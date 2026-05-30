@@ -1,0 +1,44 @@
+{
+  "song_id": "2b5946af-14df-4ca4-8159-52399eb9e572",
+  "source_audio_filename": "Street_Claws.mp3",
+  "title": null,
+  "title_translate": null,
+  "description": null,
+  "description_translate": null,
+  "full_text": "Test lyrics for API",
+  "full_translated_text": null,
+  "language_lvl": null,
+  "segments": [
+    {
+      "text": "Test lyrics for API",
+      "start": 1.86,
+      "end": 176.16,
+      "words": [
+        {
+          "word": "Test",
+          "start": 1.86,
+          "end": 2.38,
+          "confidence": 0.11
+        },
+        {
+          "word": "lyrics",
+          "start": 2.38,
+          "end": 4.58,
+          "confidence": 0.75
+        },
+        {
+          "word": "for",
+          "start": 4.58,
+          "end": 4.88,
+          "confidence": 0.98
+        },
+        {
+          "word": "API",
+          "start": 4.88,
+          "end": 5.26,
+          "confidence": 0.98
+        }
+      ]
+    }
+  ]
+}

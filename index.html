@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Karaoke Timing Service</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #08111f;
+        --bg-2: #111d35;
+        --panel: rgba(13, 20, 38, 0.84);
+        --panel-border: rgba(140, 170, 255, 0.18);
+        --text: #eef2ff;
+        --muted: #a8b3d6;
+        --accent: #66e3c4;
+        --danger: #ff7a90;
+        --accent-2: #8eb4ff;
+        --shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family:
+          "Aptos",
+          "Segoe UI",
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(
+            circle at top left,
+            rgba(102, 227, 196, 0.16),
+            transparent 30%
+          ),
+          radial-gradient(
+            circle at top right,
+            rgba(124, 167, 255, 0.18),
+            transparent 28%
+          ),
+          linear-gradient(160deg, var(--bg), var(--bg-2));
+      }
+
+      .shell {
+        width: min(1220px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 28px 0 40px;
+      }
+
+      .hero {
+        display: grid;
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        width: fit-content;
+        padding: 8px 12px;
+        border: 1px solid var(--panel-border);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.04);
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(34px, 5vw, 58px);
+        line-height: 0.95;
+        letter-spacing: -0.04em;
+      }
+
+      .subtitle {
+        max-width: 760px;
+        margin: 0;
+        color: var(--muted);
+        font-size: 16px;
+        line-height: 1.6;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: minmax(0, 460px) minmax(0, 1fr);
+        gap: 20px;
+        align-items: start;
+      }
+
+      .card {
+        border: 1px solid var(--panel-border);
+        border-radius: 24px;
+        background: var(--panel);
+        box-shadow: var(--shadow);
+        backdrop-filter: blur(18px);
+        overflow: hidden;
+      }
+
+      .card-head {
+        padding: 20px 20px 0;
+      }
+
+      .card-body {
+        padding: 20px;
+        display: grid;
+        gap: 16px;
+      }
+
+      .stack {
+        display: grid;
+        gap: 16px;
+      }
+
+      .field-grid {
+        display: grid;
+        gap: 14px;
+      }
+
+      .field-grid.two {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .field-grid.three {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .section-label {
+        margin: 0 0 6px;
+        color: var(--muted);
+        font-size: 12px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 8px;
+        color: var(--muted);
+        font-size: 13px;
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+      }
+
+      input[type="file"],
+      input[type="text"],
+      select,
+      textarea {
+        width: 100%;
+        border: 1px solid rgba(140, 170, 255, 0.16);
+        border-radius: 16px;
+        background: rgba(6, 10, 22, 0.72);
+        color: var(--text);
+        outline: none;
+      }
+
+      input[type="text"],
+      select {
+        min-height: 48px;
+        padding: 0 14px;
+      }
+
+      input[type="file"] {
+        padding: 14px;
+      }
+
+      textarea {
+        min-height: 220px;
+        resize: vertical;
+        padding: 14px 16px;
+        line-height: 1.5;
+        font: inherit;
+      }
+
+      textarea.compact {
+        min-height: 112px;
+      }
+
+      input[type="file"]::file-selector-button {
+        margin-right: 12px;
+        border: 0;
+        border-radius: 999px;
+        padding: 10px 14px;
+        background: rgba(102, 227, 196, 0.18);
+        color: var(--text);
+        cursor: pointer;
+      }
+
+      .actions {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        align-items: center;
+        padding-top: 4px;
+      }
+
+      button {
+        border: 0;
+        border-radius: 999px;
+        padding: 13px 18px;
+        color: #05111a;
+        background: linear-gradient(135deg, var(--accent), #9ef0dc);
+        font-weight: 700;
+        cursor: pointer;
+        transition:
+          transform 0.18s ease,
+          filter 0.18s ease;
+      }
+
+      button:hover {
+        transform: translateY(-1px);
+        filter: brightness(1.04);
+      }
+
+      button:disabled {
+        cursor: wait;
+        opacity: 0.72;
+        transform: none;
+      }
+
+      .ghost {
+        background: rgba(255, 255, 255, 0.06);
+        color: var(--text);
+        border: 1px solid rgba(140, 170, 255, 0.16);
+      }
+
+      .ghost:hover {
+        border-color: rgba(140, 170, 255, 0.32);
+      }
+
+      .status {
+        min-height: 24px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .status.error {
+        color: var(--danger);
+      }
+      .status.ok {
+        color: var(--accent);
+      }
+
+      pre {
+        margin: 0;
+        padding: 20px;
+        min-height: 560px;
+        max-height: 72vh;
+        overflow: auto;
+        border-top: 1px solid rgba(140, 170, 255, 0.12);
+        background: linear-gradient(
+          180deg,
+          rgba(14, 22, 40, 0.9),
+          rgba(6, 10, 22, 0.88)
+        );
+        color: #dbe6ff;
+        font-size: 13px;
+        line-height: 1.55;
+      }
+
+      .meta {
+        display: grid;
+        gap: 6px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      @media (max-width: 920px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .field-grid.two,
+        .field-grid.three {
+          grid-template-columns: 1fr;
+        }
+        pre {
+          min-height: 280px;
+          max-height: 420px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div class="eyebrow">Karaoke Timing Service</div>
+        <h1>Загрузите трек и получите разметку по словам.</h1>
+        <p class="subtitle">
+          Простой интерфейс для отправки аудио в Whisper + Demucs. Слева
+          загружаете файл и текст, справа сразу видите ответ API в JSON.
+        </p>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <div class="card-head">
+            <div class="meta">
+              <div>1. Выберите аудиофайл</div>
+              <div>2. Вставьте текст песни и перевод</div>
+              <div>3. Заполните метаданные</div>
+              <div>4. Нажмите обработать</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <form id="song-form">
+              <div class="stack">
+                <div>
+                  <label for="audio">Audio file</label>
+                  <input
+                    id="audio"
+                    name="audio"
+                    type="file"
+                    accept="audio/*"
+                    required
+                  />
+                </div>
+                <div>
+                  <label for="lyrics">Lyrics</label>
+                  <textarea
+                    id="lyrics"
+                    name="lyrics"
+                    placeholder="Вставьте сюда текст песни..."
+                    required
+                  ></textarea>
+                </div>
+                <div class="stack">
+                  <div>
+                    <label for="full_translated_text"
+                      >Full translated text</label
+                    >
+                    <textarea
+                      id="full_translated_text"
+                      name="full_translated_text"
+                      placeholder="Перевод текста песни, если нужен..."
+                    ></textarea>
+                  </div>
+                  <div class="field-grid two">
+                    <div>
+                      <label for="title">Title</label>
+                      <input
+                        id="title"
+                        name="title"
+                        type="text"
+                        placeholder="Название трека"
+                      />
+                    </div>
+                    <div>
+                      <label for="title_translate">Title translate</label>
+                      <input
+                        id="title_translate"
+                        name="title_translate"
+                        type="text"
+                        placeholder="Перевод названия"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div class="stack">
+                  <div>
+                    <label for="description">Description</label>
+                    <textarea
+                      id="description"
+                      name="description"
+                      class=""
+                      placeholder="Краткое описание"
+                    ></textarea>
+                  </div>
+                  <div>
+                    <label for="description_translate"
+                      >Description translate</label
+                    >
+                    <textarea
+                      id="description_translate"
+                      name="description_translate"
+                      class=""
+                      placeholder="Перевод описания"
+                    ></textarea>
+                  </div>
+                  <div>
+                    <label for="language_lvl">Language level</label>
+                    <select id="language_lvl" name="language_lvl">
+                      <option value="">Не выбрано</option>
+                      <option value="A1">A1</option>
+                      <option value="A2">A2</option>
+                      <option value="B1">B1</option>
+                      <option value="B2">B2</option>
+                      <option value="C1">C1</option>
+                      <option value="C2">C2</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="actions">
+                  <button id="submit-btn" type="submit">Обработать</button>
+                  <button class="ghost" type="button" id="save-btn" disabled>
+                    Сохранить в jsonb
+                  </button>
+                  <button class="ghost" type="button" id="reset-btn">
+                    Очистить
+                  </button>
+                </div>
+                <div id="status" class="status">Готово к загрузке.</div>
+              </div>
+            </form>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div class="meta">
+              <div>Ответ сервера</div>
+              <div>JSON появится после обработки</div>
+            </div>
+          </div>
+          <pre id="result">
+{
+  "song_id": null,
+  "source_audio_filename": null,
+  "title": null,
+  "title_translate": null,
+  "description": null,
+  "description_translate": null,
+  "full_text": "",
+  "full_translated_text": null,
+  "language_lvl": null,
+  "segments": []
+}</pre
+          >
+        </article>
+      </section>
+    </main>
+
+    <script>
+      const form = document.getElementById("song-form");
+      const audioInput = document.getElementById("audio");
+      const lyricsInput = document.getElementById("lyrics");
+      const fullTranslatedTextInput = document.getElementById(
+        "full_translated_text",
+      );
+      const titleInput = document.getElementById("title");
+      const titleTranslateInput = document.getElementById("title_translate");
+      const descriptionInput = document.getElementById("description");
+      const descriptionTranslateInput = document.getElementById(
+        "description_translate",
+      );
+      const languageLvlInput = document.getElementById("language_lvl");
+      const submitBtn = document.getElementById("submit-btn");
+      const saveBtn = document.getElementById("save-btn");
+      const resetBtn = document.getElementById("reset-btn");
+      const statusEl = document.getElementById("status");
+      const resultEl = document.getElementById("result");
+      let lastResult = null;
+
+      function setStatus(message, kind = "") {
+        statusEl.textContent = message;
+        statusEl.className = kind ? `status ${kind}` : "status";
+      }
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+
+        const audioFile = audioInput.files[0];
+        if (!audioFile) {
+          setStatus("Выберите аудиофайл.", "error");
+          return;
+        }
+
+        const formData = new FormData();
+        formData.append("audio", audioFile);
+        formData.append("lyrics", lyricsInput.value.trim());
+        formData.append(
+          "full_translated_text",
+          fullTranslatedTextInput.value.trim(),
+        );
+        formData.append("title", titleInput.value.trim());
+        formData.append("title_translate", titleTranslateInput.value.trim());
+        formData.append("description", descriptionInput.value.trim());
+        formData.append(
+          "description_translate",
+          descriptionTranslateInput.value.trim(),
+        );
+        formData.append("language_lvl", languageLvlInput.value);
+
+        submitBtn.disabled = true;
+        saveBtn.disabled = true;
+        resetBtn.disabled = true;
+        setStatus("Обрабатываю трек... это может занять время.", "");
+        resultEl.textContent = "Waiting for server response...";
+
+        try {
+          const response = await fetch("/process-song", {
+            method: "POST",
+            body: formData,
+          });
+
+          const payload = await response.json();
+
+          if (!response.ok) {
+            throw new Error(payload.detail || "Ошибка обработки");
+          }
+
+          lastResult = payload;
+          resultEl.textContent = JSON.stringify(payload, null, 2);
+          saveBtn.disabled = false;
+          setStatus("Готово. Результат получен.", "ok");
+        } catch (error) {
+          setStatus(error.message || "Не удалось отправить запрос.", "error");
+          lastResult = null;
+          saveBtn.disabled = true;
+          resultEl.textContent = JSON.stringify(
+            { error: error.message || "Request failed" },
+            null,
+            2,
+          );
+        } finally {
+          submitBtn.disabled = false;
+          resetBtn.disabled = false;
+        }
+      });
+
+      saveBtn.addEventListener("click", async () => {
+        if (!lastResult) {
+          setStatus(
+            "Сначала обработайте трек, чтобы было что сохранять.",
+            "error",
+          );
+          return;
+        }
+
+        saveBtn.disabled = true;
+        setStatus("Сохраняю в jsonb...", "");
+
+        try {
+          const response = await fetch("/save-jsonb", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify({
+              data: lastResult,
+            }),
+          });
+
+          const payload = await response.json();
+
+          if (!response.ok) {
+            throw new Error(payload.detail || "Не удалось сохранить jsonb");
+          }
+
+          setStatus(`Сохранено: ${payload.path}`, "ok");
+        } catch (error) {
+          setStatus(error.message || "Не удалось сохранить jsonb.", "error");
+        } finally {
+          saveBtn.disabled = !lastResult;
+        }
+      });
+
+      resetBtn.addEventListener("click", () => {
+        form.reset();
+        lastResult = null;
+        saveBtn.disabled = true;
+        resultEl.textContent =
+          '{\n  "song_id": null,\n  "source_audio_filename": null,\n  "title": null,\n  "title_translate": null,\n  "description": null,\n  "description_translate": null,\n  "full_text": "",\n  "full_translated_text": null,\n  "language_lvl": null,\n  "audio_duration": null,\n  "segments": []\n}';
+        setStatus("Готово к загрузке.");
+      });
+    </script>
+  </body>
+</html>

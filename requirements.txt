@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+whisper-timestamped
+demucs
+imageio_ffmpeg
+python-multipart
