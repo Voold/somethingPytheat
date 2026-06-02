@@ -55,8 +55,13 @@ def ensure_ffmpeg_on_path() -> str:
     shim_dir.mkdir(parents=True, exist_ok=True)
     shim_path = shim_dir / "ffmpeg.exe"
 
-    if not shim_path.exists():
-        shutil.copy2(ffmpeg_exe, shim_path)
+    try:
+        if not shim_path.exists():
+            shutil.copy2(ffmpeg_exe, shim_path)
+        chosen_exe = shim_path
+    except Exception as e:
+        print(f"FFmpeg shim setup failed, using bundled executable directly: {e}")
+        chosen_exe = ffmpeg_exe
 
     ffmpeg_dir = str(shim_dir)
     path_value = os.environ.get("PATH", "")
@@ -64,7 +69,7 @@ def ensure_ffmpeg_on_path() -> str:
     if ffmpeg_dir not in path_value:
         os.environ["PATH"] = ffmpeg_dir + os.pathsep + path_value
 
-    return str(shim_path)
+    return str(chosen_exe)
 
 
 FFMPEG_EXE = ensure_ffmpeg_on_path()
@@ -271,6 +276,49 @@ def normalize_karaoke_segments(segments: list, audio_duration: Optional[float] =
         current["end"] = round(current_end, 3)
 
 
+def insert_silence_segments(segments: list, audio_duration: Optional[float] = None):
+    if not segments:
+        return segments
+
+    expanded_segments = []
+    previous_end = 0.0
+    epsilon = 0.001
+
+    for segment in segments:
+        start = float(segment.get("start") or 0.0)
+        end = float(segment.get("end") or start)
+        if end < start:
+            end = start
+
+        if start - previous_end > epsilon:
+            expanded_segments.append(
+                {
+                    "text": "",
+                    "start": round(previous_end, 3),
+                    "end": round(start, 3),
+                    "words": [],
+                }
+            )
+
+        normalized_segment = dict(segment)
+        normalized_segment["start"] = round(start, 3)
+        normalized_segment["end"] = round(end, 3)
+        expanded_segments.append(normalized_segment)
+        previous_end = end
+
+    if audio_duration is not None and audio_duration > 0 and float(audio_duration) - previous_end > epsilon:
+        expanded_segments.append(
+            {
+                "text": "",
+                "start": round(previous_end, 3),
+                "end": round(float(audio_duration), 3),
+                "words": [],
+            }
+        )
+
+    return expanded_segments
+
+
 def build_strict_karaoke_json(
     session_id: str,
     lyrics: str,
@@ -381,6 +429,7 @@ def build_strict_karaoke_json(
         )
 
     normalize_karaoke_segments(segments, audio_duration=audio_duration)
+    segments = insert_silence_segments(segments, audio_duration=audio_duration)
 
     return build_karaoke_payload(
         session_id,
@@ -431,18 +480,12 @@ async def process_song(
         if audio_duration is None:
             audio_duration = len(audio_data) / 16000.0
 
-        # A very long initial prompt can make Whisper loop and duplicate text.
-        # Keep only a short hint to stabilize decoding.
-        prompt_hint = " ".join(re.findall(r"\S+", lyrics))[:180]
-        
-        # We use the original lyrics as an initial prompt to help Whisper
-        # Note: For strict forced alignment, whisper-timestamped is quite good.
         result = whisper.transcribe(
             model, 
             audio_data, 
             language="en",
-            initial_prompt=prompt_hint or None,
             condition_on_previous_text=False,
+            refine_whisper_precision=0.02,
             verbose=False,
         )
         
@@ -469,6 +512,7 @@ async def process_song(
             language_lvl=language_lvl,
         )
         normalize_karaoke_segments(karaoke_json.get("segments", []), audio_duration=audio_duration)
+        karaoke_json["segments"] = insert_silence_segments(karaoke_json.get("segments", []), audio_duration=audio_duration)
 
         # Persist karaoke JSONB into export/ and return it (no audio files)
         EXPORT_ROOT.mkdir(parents=True, exist_ok=True)
@@ -519,6 +563,7 @@ async def save_jsonb(payload: dict):
                 audio_duration = max(audio_duration, parsed_audio_duration)
 
         normalize_karaoke_segments(data.get("segments", []), audio_duration=audio_duration)
+        data["segments"] = insert_silence_segments(data.get("segments", []), audio_duration=audio_duration)
 
         EXPORT_ROOT.mkdir(parents=True, exist_ok=True)
 

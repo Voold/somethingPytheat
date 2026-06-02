@@ -1,5 +1,5 @@
 {
-  "song_id": "dbaccc9b-f583-40c5-8b0b-5dc8bd8f9d05",
+  "song_id": "65ffe6d5-f91f-4a94-8855-d562faa426a7",
   "source_audio_filename": "street_claws.mp3",
   "title": "Street Claws",
   "title_translate": "Уличные Когти",
@@ -7,1363 +7,1240 @@
   "description_translate": "мяу мяу мяу мяу мяу мяу",
   "full_text": "Yo...\r\nThe sun goes down.\r\nThe humans are sleeping.\r\nBut the streets... the streets are waking up.\r\nListen.\r\n\r\nThe moon is bright, the lights are low\r\nWe step outside, we’re ready to go\r\nNo more milk, no more soft beds\r\nWe got dangerous thoughts inside our heads\r\nLook at my eyes, they glow in the dark\r\nWe are the kings of the street and the park\r\nWe move in shadows, we move in a group\r\nWhile you’re inside eating your soup\r\nWe’re climbing the walls, we’re jumping the fence\r\nThe vibe in the city is getting intense.\r\n\r\nThe city is ours, the cats are free\r\nWe cause the trouble that you can’t see\r\nNo rules tonight, just noise and fire\r\nWe’re taking the streets, we’re going higher\r\nThe underground kings are finally found\r\nListen to the paws hitting the ground.\r\n\r\nWe jump on your cars, we break the glass\r\nIf you see us coming, you better pass\r\nThe big dogs bark, but then they hide\r\nBecause they know we’re coming inside\r\nForget the toys, we want the power\r\nThis is the day, this is the hour\r\nThrow the trash cans, make a big mess\r\nWe bring the chaos, we bring the stress\r\nFrom the roof to the ground, we run the block\r\nWe don’t stop until six o'clock.\r\n\r\nSoft fur, but the heart is cold\r\nWe do exactly what we are told... by no one.\r\nNo one owns us.\r\nNo one stops us.\r\n\r\nThe city is ours, the cats are free\r\nWe cause the trouble that you can’t see\r\nNo rules tonight, just noise and fire\r\nWe’re taking the streets, we’re going higher\r\nThe underground kings are finally found\r\nListen to the paws hitting the ground.\r\n\r\nThe sun is rising...\r\nThe morning is near.\r\nBut look at the mess, and feel the fear.\r\nWe’re going back to our homes for now...\r\nBut tonight?\r\nTonight we own the town.",
   "full_translated_text": "Йо...\r\nСолнце заходит.\r\nЛюди спят.\r\nНо улицы... улицы просыпаются.\r\nСлушай.\r\n\r\nЛуна яркая, огни приглушены\r\nМы выходим наружу, мы готовы действовать\r\nБольше никакого молока, никаких мягких кроватей\r\nУ нас в головах опасные мысли\r\nПосмотри в мои глаза, они светятся в темноте\r\nМы короли улиц и парка\r\nМы двигаемся в тенях, мы двигаемся группой\r\nПока ты сидишь внутри и ешь свой суп\r\nМы карабкаемся по стенам, мы перепрыгиваем через забор\r\nАтмосфера в городе становится напряженной.\r\n\r\nГород наш, коты свободны\r\nМы создаем неприятности, которых вы не видите\r\nНикаких правил сегодня ночью, только шум и огонь\r\nМы захватываем улицы, мы поднимаемся выше\r\nПодпольные короли наконец-то найдены\r\nПослушай, как лапы бьют по земле.\r\n\r\nМы прыгаем на ваши машины, мы бьем стекла\r\nЕсли видишь, что мы идем, тебе лучше пройти мимо\r\nБольшие собаки лают, но потом прячутся\r\nПотому что они знают, что мы идем внутрь\r\nЗабудь про игрушки, мы хотим власть\r\nЭто тот самый день, это тот самый час\r\nОпрокидывайте мусорные баки, устраивайте большой беспорядок\r\nМы приносим хаос, мы приносим стресс\r\nОт крыши до земли — мы заправляем этим кварталом\r\nМы не остановимся до шести часов.\r\n\r\nМягкая шерсть, но сердце холодное\r\nМы делаем ровно то, что нам говорят... никто.\r\nНикто нами не владеет.\r\nНикто нас не остановит.\r\n\r\nГород наш, коты свободны\r\nМы создаем неприятности, которых вы не видите\r\nНикаких правил сегодня ночью, только шум и огонь\r\nМы захватываем улицы, мы поднимаемся выше\r\nПодпольные короли наконец-то найдены\r\nПослушай, как лапы бьют по земле.\r\n\r\nСолнце встает...\r\nУтро близко.\r\nНо посмотри на этот беспорядок и почувствуй страх.\r\nА пока мы возвращаемся в свои дома...\r\nНо сегодня ночью?\r\nСегодня ночью город принадлежит нам.",
-  "language_lvl": "B1",
+  "language_lvl": "B2",
   "audio_duration": 176.18,
   "segments": [
     {
+      "text": "",
+      "start": 0.0,
+      "end": 1.88,
+      "words": []
+    },
+    {
       "text": "Yo...",
-      "start": 1.86,
-      "end": 2.1,
+      "start": 1.88,
+      "end": 2.78,
       "words": [
         {
           "word": "Yo...",
-          "start": 1.86,
-          "end": 2.1,
-          "confidence": 0.41
-        }
-      ]
-    },
-    {
-      "text": "The sun goes down.",
-      "start": 2.1,
-      "end": 3.42,
-      "words": [
-        {
-          "word": "The",
-          "start": 2.1,
-          "end": 2.46,
-          "confidence": 0.99
-        },
-        {
-          "word": "sun",
-          "start": 2.46,
-          "end": 2.7,
-          "confidence": 0.97
-        },
-        {
-          "word": "goes",
-          "start": 2.82,
-          "end": 3.08,
-          "confidence": 0.97
-        },
-        {
-          "word": "down.",
-          "start": 3.08,
-          "end": 3.42,
-          "confidence": 0.99
-        }
-      ]
-    },
-    {
-      "text": "The humans are sleeping.",
-      "start": 3.42,
-      "end": 4.32,
-      "words": [
-        {
-          "word": "The",
-          "start": 3.42,
-          "end": 3.54,
-          "confidence": 0.89
-        },
-        {
-          "word": "humans",
-          "start": 3.54,
-          "end": 4.08,
-          "confidence": 0.98
-        },
-        {
-          "word": "are",
-          "start": 4.08,
-          "end": 4.16,
-          "confidence": 0.64
-        },
-        {
-          "word": "sleeping.",
-          "start": 4.16,
-          "end": 4.32,
+          "start": 1.88,
+          "end": 2.06,
           "confidence": 0.47
         }
       ]
     },
     {
-      "text": "But the streets... the streets are waking up.",
-      "start": 4.32,
-      "end": 4.76,
-      "words": [
-        {
-          "word": "But",
-          "start": 4.32,
-          "end": 4.48,
-          "confidence": 0.91
-        },
-        {
-          "word": "the",
-          "start": 4.48,
-          "end": 4.64,
-          "confidence": 0.99
-        },
-        {
-          "word": "streets...",
-          "start": 4.64,
-          "end": 4.66,
-          "confidence": 0.95
-        },
-        {
-          "word": "the",
-          "start": 4.66,
-          "end": 4.68,
-          "confidence": 0.81
-        },
-        {
-          "word": "streets",
-          "start": 4.68,
-          "end": 4.7,
-          "confidence": 0.94
-        },
-        {
-          "word": "are",
-          "start": 4.7,
-          "end": 4.72,
-          "confidence": 0.09
-        },
-        {
-          "word": "waking",
-          "start": 4.72,
-          "end": 4.74,
-          "confidence": 0.36
-        },
-        {
-          "word": "up.",
-          "start": 4.74,
-          "end": 4.76,
-          "confidence": 0.33
-        }
-      ]
-    },
-    {
-      "text": "Listen.",
-      "start": 4.76,
-      "end": 4.78,
-      "words": [
-        {
-          "word": "Listen.",
-          "start": 4.76,
-          "end": 4.78,
-          "confidence": 0.14
-        }
-      ]
-    },
-    {
-      "text": "The moon is bright, the lights are low",
-      "start": 4.78,
-      "end": 8.66,
+      "text": "The sun goes down.",
+      "start": 2.78,
+      "end": 5.9,
       "words": [
         {
           "word": "The",
-          "start": 4.78,
-          "end": 4.8,
-          "confidence": 0.19
+          "start": 2.78,
+          "end": 4.32,
+          "confidence": 0.91
         },
         {
-          "word": "moon",
-          "start": 4.8,
-          "end": 4.82,
-          "confidence": 0.26
+          "word": "sun",
+          "start": 4.32,
+          "end": 4.58,
+          "confidence": 0.85
         },
         {
-          "word": "is",
-          "start": 4.82,
-          "end": 4.84,
-          "confidence": 0.3
+          "word": "goes",
+          "start": 4.58,
+          "end": 4.88,
+          "confidence": 0.99
         },
         {
-          "word": "bright,",
-          "start": 4.84,
+          "word": "down.",
+          "start": 4.88,
           "end": 5.26,
-          "confidence": 0.82
-        },
+          "confidence": 0.97
+        }
+      ]
+    },
+    {
+      "text": "The humans are sleeping.",
+      "start": 5.9,
+      "end": 8.8,
+      "words": [
         {
-          "word": "the",
-          "start": 6.5,
+          "word": "The",
+          "start": 5.9,
           "end": 7.16,
-          "confidence": 0.51
+          "confidence": 0.88
         },
         {
-          "word": "lights",
+          "word": "humans",
           "start": 7.16,
           "end": 7.46,
-          "confidence": 0.54
+          "confidence": 0.98
         },
         {
           "word": "are",
           "start": 7.46,
           "end": 7.72,
-          "confidence": 0.99
+          "confidence": 0.98
+        },
+        {
+          "word": "sleeping.",
+          "start": 7.72,
+          "end": 8.14,
+          "confidence": 0.96
+        }
+      ]
+    },
+    {
+      "text": "But the streets... the streets are waking up.",
+      "start": 8.8,
+      "end": 13.72,
+      "words": [
+        {
+          "word": "But",
+          "start": 8.8,
+          "end": 10.58,
+          "confidence": 0.72
+        },
+        {
+          "word": "the",
+          "start": 10.58,
+          "end": 10.74,
+          "confidence": 0.98
+        },
+        {
+          "word": "streets...",
+          "start": 10.74,
+          "end": 11.26,
+          "confidence": 0.97
+        },
+        {
+          "word": "the",
+          "start": 11.92,
+          "end": 12.52,
+          "confidence": 0.93
+        },
+        {
+          "word": "streets",
+          "start": 12.52,
+          "end": 12.82,
+          "confidence": 0.98
+        },
+        {
+          "word": "are",
+          "start": 12.82,
+          "end": 13.06,
+          "confidence": 0.98
+        },
+        {
+          "word": "waking",
+          "start": 13.06,
+          "end": 13.38,
+          "confidence": 0.96
+        },
+        {
+          "word": "up.",
+          "start": 13.38,
+          "end": 13.72,
+          "confidence": 0.86
+        }
+      ]
+    },
+    {
+      "text": "",
+      "start": 13.72,
+      "end": 15.12,
+      "words": []
+    },
+    {
+      "text": "Listen.",
+      "start": 15.12,
+      "end": 15.46,
+      "words": [
+        {
+          "word": "Listen.",
+          "start": 15.12,
+          "end": 15.46,
+          "confidence": 0.82
+        }
+      ]
+    },
+    {
+      "text": "",
+      "start": 15.46,
+      "end": 22.18,
+      "words": []
+    },
+    {
+      "text": "The moon is bright, the lights are low",
+      "start": 22.18,
+      "end": 24.04,
+      "words": [
+        {
+          "word": "The",
+          "start": 22.18,
+          "end": 22.24,
+          "confidence": 0.27
+        },
+        {
+          "word": "moon",
+          "start": 22.24,
+          "end": 22.58,
+          "confidence": 0.95
+        },
+        {
+          "word": "is",
+          "start": 22.58,
+          "end": 22.76,
+          "confidence": 0.93
+        },
+        {
+          "word": "bright,",
+          "start": 22.76,
+          "end": 23.02,
+          "confidence": 0.94
+        },
+        {
+          "word": "the",
+          "start": 23.22,
+          "end": 23.24,
+          "confidence": 0.98
+        },
+        {
+          "word": "lights",
+          "start": 23.24,
+          "end": 23.46,
+          "confidence": 0.91
+        },
+        {
+          "word": "are",
+          "start": 23.46,
+          "end": 23.66,
+          "confidence": 0.97
         },
         {
           "word": "low",
-          "start": 7.72,
-          "end": 8.14,
-          "confidence": 0.98
+          "start": 23.66,
+          "end": 23.9,
+          "confidence": 0.99
         }
       ]
     },
     {
       "text": "We step outside, we’re ready to go",
-      "start": 8.66,
-      "end": 13.36,
+      "start": 24.04,
+      "end": 25.7,
       "words": [
         {
           "word": "We",
-          "start": 8.66,
-          "end": 10.56,
-          "confidence": 0.39
+          "start": 24.04,
+          "end": 24.12,
+          "confidence": 0.84
         },
         {
           "word": "step",
-          "start": 10.56,
-          "end": 10.74,
-          "confidence": 0.97
-        },
-        {
-          "word": "outside,",
-          "start": 10.74,
-          "end": 11.58,
-          "confidence": 0.96
-        },
-        {
-          "word": "we’re",
-          "start": 11.58,
-          "end": 11.64,
-          "confidence": 0.64
-        },
-        {
-          "word": "ready",
-          "start": 11.64,
-          "end": 11.66,
-          "confidence": 0.72
-        },
-        {
-          "word": "to",
-          "start": 12.86,
-          "end": 13.06,
-          "confidence": 0.95
-        },
-        {
-          "word": "go",
-          "start": 13.06,
-          "end": 13.36,
-          "confidence": 0.99
-        }
-      ]
-    },
-    {
-      "text": "No more milk, no more soft beds",
-      "start": 13.36,
-      "end": 23.24,
-      "words": [
-        {
-          "word": "No",
-          "start": 13.36,
-          "end": 13.72,
-          "confidence": 1
-        },
-        {
-          "word": "more",
-          "start": 14.26,
-          "end": 15.38,
+          "start": 24.12,
+          "end": 24.28,
           "confidence": 0.94
         },
         {
-          "word": "milk,",
-          "start": 22.18,
-          "end": 22.24,
-          "confidence": 0.52
+          "word": "outside,",
+          "start": 24.28,
+          "end": 24.68,
+          "confidence": 0.87
         },
         {
-          "word": "no",
-          "start": 22.24,
-          "end": 22.56,
+          "word": "we’re",
+          "start": 24.7,
+          "end": 25.06,
+          "confidence": 0.95
+        },
+        {
+          "word": "ready",
+          "start": 25.06,
+          "end": 25.24,
+          "confidence": 1
+        },
+        {
+          "word": "to",
+          "start": 25.24,
+          "end": 25.44,
+          "confidence": 1
+        },
+        {
+          "word": "go",
+          "start": 25.44,
+          "end": 25.7,
           "confidence": 0.97
+        }
+      ]
+    },
+    {
+      "text": "",
+      "start": 25.7,
+      "end": 26.0,
+      "words": []
+    },
+    {
+      "text": "No more milk, no more soft beds",
+      "start": 26.0,
+      "end": 27.56,
+      "words": [
+        {
+          "word": "No",
+          "start": 26,
+          "end": 26.08,
+          "confidence": 0.65
         },
         {
           "word": "more",
-          "start": 22.56,
-          "end": 22.74,
-          "confidence": 0.98
-        },
-        {
-          "word": "soft",
-          "start": 22.74,
-          "end": 23.02,
+          "start": 26.08,
+          "end": 26.28,
           "confidence": 0.99
         },
         {
-          "word": "beds",
-          "start": 23.22,
-          "end": 23.24,
-          "confidence": 0.99
-        }
-      ]
-    },
-    {
-      "text": "We got dangerous thoughts inside our heads",
-      "start": 23.24,
-      "end": 24.64,
-      "words": [
-        {
-          "word": "We",
-          "start": 23.24,
-          "end": 23.46,
+          "word": "milk,",
+          "start": 26.28,
+          "end": 26.58,
           "confidence": 0.99
         },
         {
-          "word": "got",
-          "start": 23.46,
-          "end": 23.66,
-          "confidence": 0.99
-        },
-        {
-          "word": "dangerous",
-          "start": 23.66,
-          "end": 23.9,
-          "confidence": 1
-        },
-        {
-          "word": "thoughts",
-          "start": 23.9,
-          "end": 24.1,
-          "confidence": 0.88
-        },
-        {
-          "word": "inside",
-          "start": 24.1,
-          "end": 24.26,
-          "confidence": 1
-        },
-        {
-          "word": "our",
-          "start": 24.26,
-          "end": 24.52,
-          "confidence": 0.99
-        },
-        {
-          "word": "heads",
-          "start": 24.58,
-          "end": 24.64,
-          "confidence": 0.99
-        }
-      ]
-    },
-    {
-      "text": "Look at my eyes, they glow in the dark",
-      "start": 24.64,
-      "end": 27.24,
-      "words": [
-        {
-          "word": "Look",
-          "start": 24.64,
-          "end": 24.66,
-          "confidence": 0.99
-        },
-        {
-          "word": "at",
-          "start": 24.66,
-          "end": 24.68,
-          "confidence": 0.89
-        },
-        {
-          "word": "my",
-          "start": 24.68,
-          "end": 24.7,
-          "confidence": 0.85
-        },
-        {
-          "word": "eyes,",
-          "start": 25.68,
-          "end": 26.04,
-          "confidence": 0.72
-        },
-        {
-          "word": "they",
-          "start": 26.04,
-          "end": 26.26,
-          "confidence": 1
-        },
-        {
-          "word": "glow",
-          "start": 26.26,
-          "end": 26.56,
-          "confidence": 1
-        },
-        {
-          "word": "in",
-          "start": 26.7,
+          "word": "no",
+          "start": 26.76,
           "end": 26.8,
           "confidence": 0.98
         },
         {
-          "word": "the",
+          "word": "more",
           "start": 26.8,
           "end": 27,
           "confidence": 0.99
         },
         {
-          "word": "dark",
+          "word": "soft",
           "start": 27,
           "end": 27.24,
-          "confidence": 0.99
-        }
-      ]
-    },
-    {
-      "text": "We are the kings of the street and the park",
-      "start": 27.24,
-      "end": 28.46,
-      "words": [
+          "confidence": 0.91
+        },
         {
-          "word": "We",
+          "word": "beds",
           "start": 27.24,
           "end": 27.56,
-          "confidence": 1
-        },
-        {
-          "word": "are",
-          "start": 27.56,
-          "end": 27.82,
-          "confidence": 0.77
-        },
-        {
-          "word": "the",
-          "start": 27.82,
-          "end": 28.04,
-          "confidence": 0.66
-        },
-        {
-          "word": "kings",
-          "start": 28.04,
-          "end": 28.28,
           "confidence": 0.96
-        },
-        {
-          "word": "of",
-          "start": 28.28,
-          "end": 28.36,
-          "confidence": 1
-        },
-        {
-          "word": "the",
-          "start": 28.36,
-          "end": 28.38,
-          "confidence": 0.98
-        },
-        {
-          "word": "street",
-          "start": 28.38,
-          "end": 28.4,
-          "confidence": 0.75
-        },
-        {
-          "word": "and",
-          "start": 28.4,
-          "end": 28.42,
-          "confidence": 0.79
-        },
-        {
-          "word": "the",
-          "start": 28.42,
-          "end": 28.44,
-          "confidence": 0.33
-        },
-        {
-          "word": "park",
-          "start": 28.44,
-          "end": 28.46,
-          "confidence": 0.64
         }
       ]
     },
     {
-      "text": "We move in shadows, we move in a group",
-      "start": 28.46,
-      "end": 30.8,
+      "text": "We got dangerous thoughts inside our heads",
+      "start": 27.56,
+      "end": 29.74,
       "words": [
         {
           "word": "We",
-          "start": 28.46,
-          "end": 28.8,
-          "confidence": 0.94
+          "start": 27.56,
+          "end": 27.96,
+          "confidence": 0.45
         },
         {
-          "word": "move",
+          "word": "got",
+          "start": 27.96,
+          "end": 28.06,
+          "confidence": 1
+        },
+        {
+          "word": "dangerous",
+          "start": 28.06,
+          "end": 28.44,
+          "confidence": 0.7
+        },
+        {
+          "word": "thoughts",
+          "start": 28.44,
+          "end": 28.8,
+          "confidence": 0.92
+        },
+        {
+          "word": "inside",
           "start": 28.8,
           "end": 29.2,
-          "confidence": 0.95
+          "confidence": 0.88
         },
         {
-          "word": "in",
+          "word": "our",
           "start": 29.2,
           "end": 29.5,
           "confidence": 0.94
         },
         {
-          "word": "shadows,",
+          "word": "heads",
           "start": 29.5,
-          "end": 29.78,
-          "confidence": 0.99
-        },
+          "end": 29.74,
+          "confidence": 0.88
+        }
+      ]
+    },
+    {
+      "text": "",
+      "start": 29.74,
+      "end": 29.86,
+      "words": []
+    },
+    {
+      "text": "Look at my eyes, they glow in the dark",
+      "start": 29.86,
+      "end": 31.58,
+      "words": [
         {
-          "word": "we",
-          "start": 29.88,
+          "word": "Look",
+          "start": 29.86,
           "end": 30.06,
           "confidence": 0.98
         },
         {
-          "word": "move",
+          "word": "at",
           "start": 30.06,
-          "end": 30.18,
-          "confidence": 0.94
+          "end": 30.2,
+          "confidence": 0.95
         },
         {
-          "word": "in",
-          "start": 30.18,
+          "word": "my",
+          "start": 30.2,
           "end": 30.34,
           "confidence": 1
         },
         {
-          "word": "a",
+          "word": "eyes,",
           "start": 30.34,
           "end": 30.62,
           "confidence": 1
         },
         {
-          "word": "group",
+          "word": "they",
           "start": 30.78,
           "end": 30.8,
+          "confidence": 0.98
+        },
+        {
+          "word": "glow",
+          "start": 30.8,
+          "end": 30.98,
+          "confidence": 0.92
+        },
+        {
+          "word": "in",
+          "start": 30.98,
+          "end": 31.12,
+          "confidence": 0.98
+        },
+        {
+          "word": "the",
+          "start": 31.12,
+          "end": 31.26,
+          "confidence": 1
+        },
+        {
+          "word": "dark",
+          "start": 31.26,
+          "end": 31.58,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "text": "We are the kings of the street and the park",
+      "start": 31.58,
+      "end": 33.3,
+      "words": [
+        {
+          "word": "We",
+          "start": 31.58,
+          "end": 31.96,
+          "confidence": 0.42
+        },
+        {
+          "word": "are",
+          "start": 31.96,
+          "end": 32,
+          "confidence": 0.49
+        },
+        {
+          "word": "the",
+          "start": 32,
+          "end": 32.12,
+          "confidence": 0.82
+        },
+        {
+          "word": "kings",
+          "start": 32.12,
+          "end": 32.3,
+          "confidence": 0.68
+        },
+        {
+          "word": "of",
+          "start": 32.3,
+          "end": 32.46,
+          "confidence": 0.96
+        },
+        {
+          "word": "the",
+          "start": 32.46,
+          "end": 32.56,
+          "confidence": 0.87
+        },
+        {
+          "word": "street",
+          "start": 32.56,
+          "end": 32.74,
+          "confidence": 0.7
+        },
+        {
+          "word": "and",
+          "start": 32.74,
+          "end": 32.92,
+          "confidence": 0.69
+        },
+        {
+          "word": "the",
+          "start": 32.92,
+          "end": 33.04,
+          "confidence": 0.91
+        },
+        {
+          "word": "park",
+          "start": 33.04,
+          "end": 33.3,
+          "confidence": 0.87
+        }
+      ]
+    },
+    {
+      "text": "",
+      "start": 33.3,
+      "end": 33.46,
+      "words": []
+    },
+    {
+      "text": "We move in shadows, we move in a group",
+      "start": 33.46,
+      "end": 35.58,
+      "words": [
+        {
+          "word": "We",
+          "start": 33.46,
+          "end": 33.66,
+          "confidence": 0.73
+        },
+        {
+          "word": "move",
+          "start": 33.66,
+          "end": 33.86,
+          "confidence": 0.95
+        },
+        {
+          "word": "in",
+          "start": 33.86,
+          "end": 34.14,
+          "confidence": 0.65
+        },
+        {
+          "word": "shadows,",
+          "start": 34.3,
+          "end": 34.42,
+          "confidence": 0.97
+        },
+        {
+          "word": "we",
+          "start": 34.42,
+          "end": 34.6,
+          "confidence": 0.99
+        },
+        {
+          "word": "move",
+          "start": 34.6,
+          "end": 34.8,
+          "confidence": 0.77
+        },
+        {
+          "word": "in",
+          "start": 34.8,
+          "end": 35.04,
+          "confidence": 0.84
+        },
+        {
+          "word": "a",
+          "start": 35.04,
+          "end": 35.3,
+          "confidence": 0.31
+        },
+        {
+          "word": "group",
+          "start": 35.3,
+          "end": 35.58,
           "confidence": 0.98
         }
       ]
     },
     {
       "text": "While you’re inside eating your soup",
-      "start": 30.8,
-      "end": 32.0,
+      "start": 35.58,
+      "end": 37.78,
       "words": [
         {
           "word": "While",
-          "start": 30.8,
-          "end": 30.98,
-          "confidence": 0.92
-        },
-        {
-          "word": "you’re",
-          "start": 30.98,
-          "end": 31.12,
+          "start": 35.58,
+          "end": 36,
           "confidence": 0.97
         },
         {
+          "word": "you’re",
+          "start": 36.24,
+          "end": 36.4,
+          "confidence": 0.43
+        },
+        {
           "word": "inside",
-          "start": 31.12,
-          "end": 31.26,
-          "confidence": 1
+          "start": 36.4,
+          "end": 36.64,
+          "confidence": 0.97
         },
         {
           "word": "eating",
-          "start": 31.26,
-          "end": 31.58,
-          "confidence": 1
+          "start": 36.64,
+          "end": 37,
+          "confidence": 0.69
         },
         {
           "word": "your",
-          "start": 31.86,
-          "end": 31.96,
-          "confidence": 0.4
+          "start": 37.36,
+          "end": 37.52,
+          "confidence": 0.97
         },
         {
           "word": "soup",
-          "start": 31.96,
-          "end": 32,
-          "confidence": 0.54
+          "start": 37.52,
+          "end": 37.78,
+          "confidence": 0.66
         }
       ]
     },
     {
       "text": "We’re climbing the walls, we’re jumping the fence",
-      "start": 32.0,
-      "end": 33.38,
+      "start": 37.78,
+      "end": 41.46,
       "words": [
         {
           "word": "We’re",
-          "start": 32,
-          "end": 32.12,
-          "confidence": 0.82
-        },
-        {
-          "word": "climbing",
-          "start": 32.12,
-          "end": 32.3,
-          "confidence": 0.71
-        },
-        {
-          "word": "the",
-          "start": 32.3,
-          "end": 32.46,
-          "confidence": 0.97
-        },
-        {
-          "word": "walls,",
-          "start": 32.46,
-          "end": 32.56,
-          "confidence": 0.91
-        },
-        {
-          "word": "we’re",
-          "start": 32.56,
-          "end": 32.74,
-          "confidence": 0.66
-        },
-        {
-          "word": "jumping",
-          "start": 32.74,
-          "end": 32.92,
-          "confidence": 0.7
-        },
-        {
-          "word": "the",
-          "start": 32.92,
-          "end": 33.04,
+          "start": 37.78,
+          "end": 38,
           "confidence": 0.99
         },
         {
-          "word": "fence",
-          "start": 33.04,
-          "end": 33.38,
+          "word": "climbing",
+          "start": 38,
+          "end": 38.36,
+          "confidence": 0.85
+        },
+        {
+          "word": "the",
+          "start": 38.54,
+          "end": 39.3,
+          "confidence": 0.91
+        },
+        {
+          "word": "walls,",
+          "start": 39.3,
+          "end": 39.58,
+          "confidence": 0.94
+        },
+        {
+          "word": "we’re",
+          "start": 39.58,
+          "end": 39.8,
+          "confidence": 0.85
+        },
+        {
+          "word": "jumping",
+          "start": 39.8,
+          "end": 40.26,
+          "confidence": 0.99
+        },
+        {
+          "word": "the",
+          "start": 40.86,
+          "end": 41.08,
           "confidence": 0.98
+        },
+        {
+          "word": "fence",
+          "start": 41.08,
+          "end": 41.46,
+          "confidence": 0.86
         }
       ]
     },
     {
       "text": "The vibe in the city is getting intense.",
-      "start": 33.38,
-      "end": 35.4,
+      "start": 41.46,
+      "end": 45.56,
       "words": [
         {
           "word": "The",
-          "start": 33.38,
-          "end": 33.66,
-          "confidence": 0.71
+          "start": 41.46,
+          "end": 41.76,
+          "confidence": 0.9
         },
         {
           "word": "vibe",
-          "start": 33.66,
-          "end": 33.86,
-          "confidence": 0.96
+          "start": 41.76,
+          "end": 41.94,
+          "confidence": 0.71
         },
         {
           "word": "in",
-          "start": 33.86,
-          "end": 34.14,
-          "confidence": 0.64
+          "start": 41.94,
+          "end": 42.4,
+          "confidence": 0.98
         },
         {
           "word": "the",
-          "start": 34.36,
-          "end": 34.42,
-          "confidence": 0.97
+          "start": 42.4,
+          "end": 42.84,
+          "confidence": 0.84
         },
         {
           "word": "city",
-          "start": 34.42,
-          "end": 34.6,
+          "start": 42.84,
+          "end": 43.26,
           "confidence": 0.99
         },
         {
           "word": "is",
-          "start": 34.6,
-          "end": 34.8,
-          "confidence": 0.83
+          "start": 43.26,
+          "end": 44.2,
+          "confidence": 0.99
         },
         {
           "word": "getting",
-          "start": 34.8,
-          "end": 35.04,
-          "confidence": 0.88
+          "start": 44.2,
+          "end": 45.02,
+          "confidence": 0.54
         },
         {
           "word": "intense.",
-          "start": 35.38,
-          "end": 35.4,
-          "confidence": 0.47
+          "start": 45.02,
+          "end": 45.56,
+          "confidence": 0.95
         }
       ]
     },
     {
       "text": "The city is ours, the cats are free",
-      "start": 35.4,
-      "end": 38.0,
+      "start": 45.56,
+      "end": 49.32,
       "words": [
         {
           "word": "The",
-          "start": 35.4,
-          "end": 35.58,
-          "confidence": 0.99
+          "start": 45.56,
+          "end": 46,
+          "confidence": 0.77
         },
         {
           "word": "city",
-          "start": 35.58,
-          "end": 36.02,
-          "confidence": 0.97
-        },
-        {
-          "word": "is",
-          "start": 36.02,
-          "end": 36.4,
-          "confidence": 0.45
-        },
-        {
-          "word": "ours,",
-          "start": 36.4,
-          "end": 36.64,
+          "start": 46,
+          "end": 46.52,
           "confidence": 0.99
         },
         {
-          "word": "the",
-          "start": 36.64,
-          "end": 37.08,
+          "word": "is",
+          "start": 46.78,
+          "end": 46.88,
+          "confidence": 0.98
+        },
+        {
+          "word": "ours,",
+          "start": 46.88,
+          "end": 47.28,
           "confidence": 0.94
         },
         {
-          "word": "cats",
-          "start": 37.38,
-          "end": 37.58,
+          "word": "the",
+          "start": 47.28,
+          "end": 47.54,
           "confidence": 0.97
         },
         {
+          "word": "cats",
+          "start": 47.54,
+          "end": 47.96,
+          "confidence": 0.99
+        },
+        {
           "word": "are",
-          "start": 37.58,
-          "end": 37.78,
-          "confidence": 0.81
+          "start": 48.94,
+          "end": 49.12,
+          "confidence": 0.82
         },
         {
           "word": "free",
-          "start": 37.78,
-          "end": 38,
-          "confidence": 1
+          "start": 49.12,
+          "end": 49.32,
+          "confidence": 0.26
         }
       ]
     },
     {
       "text": "We cause the trouble that you can’t see",
-      "start": 38.0,
-      "end": 41.76,
+      "start": 49.32,
+      "end": 52.6,
       "words": [
         {
           "word": "We",
-          "start": 38,
-          "end": 38.36,
-          "confidence": 0.69
-        },
-        {
-          "word": "cause",
-          "start": 39.04,
-          "end": 39.28,
-          "confidence": 0.91
-        },
-        {
-          "word": "the",
-          "start": 39.28,
-          "end": 39.58,
-          "confidence": 0.93
-        },
-        {
-          "word": "trouble",
-          "start": 39.58,
-          "end": 39.8,
-          "confidence": 0.82
-        },
-        {
-          "word": "that",
-          "start": 39.8,
-          "end": 40.12,
-          "confidence": 1
-        },
-        {
-          "word": "you",
-          "start": 40.38,
-          "end": 41.06,
-          "confidence": 0.96
-        },
-        {
-          "word": "can’t",
-          "start": 41.06,
-          "end": 41.46,
-          "confidence": 0.87
-        },
-        {
-          "word": "see",
-          "start": 41.46,
-          "end": 41.76,
-          "confidence": 0.93
-        }
-      ]
-    },
-    {
-      "text": "No rules tonight, just noise and fire",
-      "start": 41.76,
-      "end": 45.56,
-      "words": [
-        {
-          "word": "No",
-          "start": 41.76,
-          "end": 41.94,
-          "confidence": 0.68
-        },
-        {
-          "word": "rules",
-          "start": 41.94,
-          "end": 42.38,
-          "confidence": 0.98
-        },
-        {
-          "word": "tonight,",
-          "start": 42.38,
-          "end": 42.82,
-          "confidence": 0.84
-        },
-        {
-          "word": "just",
-          "start": 42.82,
-          "end": 43.26,
-          "confidence": 0.99
-        },
-        {
-          "word": "noise",
-          "start": 43.26,
-          "end": 43.9,
-          "confidence": 0.99
-        },
-        {
-          "word": "and",
-          "start": 44.86,
-          "end": 45.04,
-          "confidence": 0.98
-        },
-        {
-          "word": "fire",
-          "start": 45.04,
-          "end": 45.56,
-          "confidence": 0.9
-        }
-      ]
-    },
-    {
-      "text": "We’re taking the streets, we’re going higher",
-      "start": 45.56,
-      "end": 49.12,
-      "words": [
-        {
-          "word": "We’re",
-          "start": 45.56,
-          "end": 46.06,
-          "confidence": 0.8
-        },
-        {
-          "word": "taking",
-          "start": 46.06,
-          "end": 46.5,
-          "confidence": 1
-        },
-        {
-          "word": "the",
-          "start": 46.78,
-          "end": 46.88,
-          "confidence": 0.99
-        },
-        {
-          "word": "streets,",
-          "start": 46.88,
-          "end": 47.28,
-          "confidence": 0.91
-        },
-        {
-          "word": "we’re",
-          "start": 47.28,
-          "end": 47.54,
-          "confidence": 0.98
-        },
-        {
-          "word": "going",
-          "start": 47.54,
-          "end": 47.92,
-          "confidence": 0.99
-        },
-        {
-          "word": "higher",
-          "start": 48.9,
-          "end": 49.12,
-          "confidence": 0.99
-        }
-      ]
-    },
-    {
-      "text": "The underground kings are finally found",
-      "start": 49.12,
-      "end": 50.98,
-      "words": [
-        {
-          "word": "The",
-          "start": 49.12,
-          "end": 49.32,
-          "confidence": 0.31
-        },
-        {
-          "word": "underground",
           "start": 49.32,
           "end": 49.56,
           "confidence": 0.97
         },
         {
-          "word": "kings",
+          "word": "cause",
           "start": 49.56,
           "end": 49.94,
           "confidence": 0.99
         },
         {
-          "word": "are",
+          "word": "the",
           "start": 49.94,
           "end": 50.3,
           "confidence": 0.99
         },
         {
-          "word": "finally",
+          "word": "trouble",
           "start": 50.3,
-          "end": 50.66,
+          "end": 50.64,
           "confidence": 0.99
         },
         {
-          "word": "found",
-          "start": 50.66,
-          "end": 50.98,
+          "word": "that",
+          "start": 50.64,
+          "end": 51.16,
+          "confidence": 0.77
+        },
+        {
+          "word": "you",
+          "start": 51.16,
+          "end": 51.7,
           "confidence": 1
-        }
-      ]
-    },
-    {
-      "text": "Listen to the paws hitting the ground.",
-      "start": 50.98,
-      "end": 54.68,
-      "words": [
-        {
-          "word": "Listen",
-          "start": 50.98,
-          "end": 51.62,
-          "confidence": 0.72
         },
         {
-          "word": "to",
-          "start": 52.02,
+          "word": "can’t",
+          "start": 51.7,
           "end": 52.24,
-          "confidence": 0.93
+          "confidence": 0.8
         },
         {
-          "word": "the",
+          "word": "see",
           "start": 52.24,
           "end": 52.6,
           "confidence": 0.99
-        },
-        {
-          "word": "paws",
-          "start": 52.6,
-          "end": 53.24,
-          "confidence": 0.99
-        },
-        {
-          "word": "hitting",
-          "start": 53.68,
-          "end": 53.92,
-          "confidence": 0.98
-        },
-        {
-          "word": "the",
-          "start": 53.92,
-          "end": 54.38,
-          "confidence": 0.97
-        },
-        {
-          "word": "ground.",
-          "start": 54.38,
-          "end": 54.68,
-          "confidence": 0.98
         }
       ]
     },
     {
-      "text": "We jump on your cars, we break the glass",
-      "start": 54.68,
+      "text": "No rules tonight, just noise and fire",
+      "start": 52.6,
+      "end": 56.18,
+      "words": [
+        {
+          "word": "No",
+          "start": 52.6,
+          "end": 53.26,
+          "confidence": 0.99
+        },
+        {
+          "word": "rules",
+          "start": 53.66,
+          "end": 53.9,
+          "confidence": 0.98
+        },
+        {
+          "word": "tonight,",
+          "start": 53.9,
+          "end": 54.38,
+          "confidence": 0.98
+        },
+        {
+          "word": "just",
+          "start": 54.38,
+          "end": 54.7,
+          "confidence": 0.99
+        },
+        {
+          "word": "noise",
+          "start": 54.7,
+          "end": 55.28,
+          "confidence": 0.66
+        },
+        {
+          "word": "and",
+          "start": 55.64,
+          "end": 55.82,
+          "confidence": 0.86
+        },
+        {
+          "word": "fire",
+          "start": 55.82,
+          "end": 56.18,
+          "confidence": 0.93
+        }
+      ]
+    },
+    {
+      "text": "We’re taking the streets, we’re going higher",
+      "start": 56.18,
       "end": 60.08,
       "words": [
         {
-          "word": "We",
-          "start": 54.68,
-          "end": 55.32,
-          "confidence": 0.61
-        },
-        {
-          "word": "jump",
-          "start": 55.88,
-          "end": 56.22,
-          "confidence": 0.2
-        },
-        {
-          "word": "on",
-          "start": 56.22,
+          "word": "We’re",
+          "start": 56.18,
           "end": 56.42,
           "confidence": 0.99
         },
         {
-          "word": "your",
+          "word": "taking",
           "start": 56.42,
           "end": 56.92,
           "confidence": 0.98
         },
         {
-          "word": "cars,",
+          "word": "the",
           "start": 57.22,
           "end": 57.54,
-          "confidence": 0.89
+          "confidence": 0.91
         },
         {
-          "word": "we",
+          "word": "streets,",
           "start": 57.54,
           "end": 58.1,
-          "confidence": 0.84
+          "confidence": 0.9
         },
         {
-          "word": "break",
+          "word": "we’re",
           "start": 58.1,
-          "end": 58.92,
-          "confidence": 0.75
+          "end": 58.8,
+          "confidence": 0.72
         },
         {
-          "word": "the",
-          "start": 59.28,
+          "word": "going",
+          "start": 59.3,
           "end": 59.42,
           "confidence": 0.96
         },
         {
-          "word": "glass",
+          "word": "higher",
           "start": 59.42,
           "end": 60.08,
-          "confidence": 0.78
+          "confidence": 0.7
         }
       ]
     },
     {
-      "text": "If you see us coming, you better pass",
+      "text": "The underground kings are finally found",
       "start": 60.08,
-      "end": 68.64,
-      "words": [
-        {
-          "word": "If",
-          "start": 60.08,
-          "end": 61.04,
-          "confidence": 0.57
-        },
-        {
-          "word": "you",
-          "start": 62.54,
-          "end": 62.72,
-          "confidence": 0.15
-        },
-        {
-          "word": "see",
-          "start": 62.72,
-          "end": 63.4,
-          "confidence": 0.88
-        },
-        {
-          "word": "us",
-          "start": 63.4,
-          "end": 64.22,
-          "confidence": 0.98
-        },
-        {
-          "word": "coming,",
-          "start": 66.56,
-          "end": 66.88,
-          "confidence": 0.95
-        },
-        {
-          "word": "you",
-          "start": 66.88,
-          "end": 67.18,
-          "confidence": 0.97
-        },
-        {
-          "word": "better",
-          "start": 67.18,
-          "end": 67.4,
-          "confidence": 1
-        },
-        {
-          "word": "pass",
-          "start": 67.4,
-          "end": 68.64,
-          "confidence": 0.15
-        }
-      ]
-    },
-    {
-      "text": "The big dogs bark, but then they hide",
-      "start": 69.86,
-      "end": 74.6,
+      "end": 67.18,
       "words": [
         {
           "word": "The",
-          "start": 69.86,
-          "end": 70.26,
-          "confidence": 0.25
+          "start": 60.08,
+          "end": 60.82,
+          "confidence": 0.57
         },
         {
-          "word": "big",
-          "start": 70.26,
-          "end": 70.58,
-          "confidence": 0.47
+          "word": "underground",
+          "start": 62.56,
+          "end": 62.7,
+          "confidence": 0.38
         },
         {
-          "word": "dogs",
-          "start": 70.58,
-          "end": 70.8,
-          "confidence": 0.99
-        },
-        {
-          "word": "bark,",
-          "start": 70.8,
-          "end": 71.34,
-          "confidence": 0.99
-        },
-        {
-          "word": "but",
-          "start": 74,
-          "end": 74.14,
+          "word": "kings",
+          "start": 62.7,
+          "end": 63.62,
           "confidence": 1
         },
         {
-          "word": "then",
-          "start": 74.14,
-          "end": 74.3,
+          "word": "are",
+          "start": 63.62,
+          "end": 64.16,
+          "confidence": 1
+        },
+        {
+          "word": "finally",
+          "start": 66.6,
+          "end": 66.88,
           "confidence": 0.93
         },
         {
-          "word": "they",
-          "start": 74.3,
-          "end": 74.44,
-          "confidence": 0.95
-        },
-        {
-          "word": "hide",
-          "start": 74.44,
-          "end": 74.6,
-          "confidence": 0.99
+          "word": "found",
+          "start": 66.88,
+          "end": 67.18,
+          "confidence": 0.98
         }
       ]
     },
     {
-      "text": "Because they know we’re coming inside",
-      "start": 74.6,
-      "end": 76.12,
+      "text": "Listen to the paws hitting the ground.",
+      "start": 67.18,
+      "end": 74.3,
       "words": [
         {
-          "word": "Because",
-          "start": 74.6,
-          "end": 74.94,
+          "word": "Listen",
+          "start": 67.18,
+          "end": 67.42,
+          "confidence": 1
+        },
+        {
+          "word": "to",
+          "start": 67.42,
+          "end": 68.34,
+          "confidence": 0.13
+        },
+        {
+          "word": "the",
+          "start": 69.88,
+          "end": 70.48,
+          "confidence": 0.16
+        },
+        {
+          "word": "paws",
+          "start": 70.48,
+          "end": 70.86,
+          "confidence": 0.86
+        },
+        {
+          "word": "hitting",
+          "start": 70.86,
+          "end": 71.28,
+          "confidence": 0.99
+        },
+        {
+          "word": "the",
+          "start": 74.02,
+          "end": 74.14,
+          "confidence": 0.99
+        },
+        {
+          "word": "ground.",
+          "start": 74.14,
+          "end": 74.3,
+          "confidence": 0.95
+        }
+      ]
+    },
+    {
+      "text": "We jump on your cars, we break the glass",
+      "start": 74.3,
+      "end": 76.24,
+      "words": [
+        {
+          "word": "We",
+          "start": 74.3,
+          "end": 74.44,
           "confidence": 0.96
         },
         {
-          "word": "they",
+          "word": "jump",
+          "start": 74.44,
+          "end": 74.6,
+          "confidence": 0.99
+        },
+        {
+          "word": "on",
+          "start": 74.6,
+          "end": 74.94,
+          "confidence": 0.97
+        },
+        {
+          "word": "your",
           "start": 75.14,
           "end": 75.18,
           "confidence": 0.96
         },
         {
-          "word": "know",
+          "word": "cars,",
           "start": 75.18,
-          "end": 75.32,
-          "confidence": 0.93
+          "end": 75.34,
+          "confidence": 0.9
         },
         {
-          "word": "we’re",
-          "start": 75.32,
+          "word": "we",
+          "start": 75.34,
           "end": 75.46,
           "confidence": 0.99
         },
         {
-          "word": "coming",
+          "word": "break",
           "start": 75.46,
-          "end": 75.82,
+          "end": 75.78,
           "confidence": 0.98
         },
         {
-          "word": "inside",
-          "start": 76.02,
+          "word": "the",
+          "start": 75.94,
           "end": 76.12,
-          "confidence": 0.98
+          "confidence": 0.93
+        },
+        {
+          "word": "glass",
+          "start": 76.12,
+          "end": 76.24,
+          "confidence": 0.99
         }
       ]
     },
     {
-      "text": "Forget the toys, we want the power",
-      "start": 76.12,
-      "end": 77.54,
+      "text": "If you see us coming, you better pass",
+      "start": 76.24,
+      "end": 77.88,
       "words": [
         {
-          "word": "Forget",
-          "start": 76.12,
-          "end": 76.24,
-          "confidence": 0.99
-        },
-        {
-          "word": "the",
+          "word": "If",
           "start": 76.24,
-          "end": 76.38,
-          "confidence": 0.97
+          "end": 76.4,
+          "confidence": 0.96
         },
         {
-          "word": "toys,",
-          "start": 76.38,
+          "word": "you",
+          "start": 76.4,
           "end": 76.54,
-          "confidence": 0.97
+          "confidence": 0.96
         },
         {
-          "word": "we",
+          "word": "see",
           "start": 76.54,
           "end": 76.78,
-          "confidence": 0.78
+          "confidence": 0.82
         },
         {
-          "word": "want",
+          "word": "us",
           "start": 76.9,
           "end": 76.98,
           "confidence": 0.98
         },
         {
-          "word": "the",
+          "word": "coming,",
           "start": 76.98,
           "end": 77.2,
-          "confidence": 0.65
+          "confidence": 0.66
         },
         {
-          "word": "power",
+          "word": "you",
           "start": 77.2,
-          "end": 77.54,
+          "end": 77.48,
           "confidence": 0.99
+        },
+        {
+          "word": "better",
+          "start": 77.58,
+          "end": 77.72,
+          "confidence": 0.85
+        },
+        {
+          "word": "pass",
+          "start": 77.72,
+          "end": 77.88,
+          "confidence": 0.33
         }
       ]
     },
     {
-      "text": "This is the day, this is the hour",
-      "start": 77.58,
-      "end": 79.38,
+      "text": "The big dogs bark, but then they hide",
+      "start": 77.88,
+      "end": 79.94,
       "words": [
         {
-          "word": "This",
-          "start": 77.58,
-          "end": 77.72,
-          "confidence": 0.96
-        },
-        {
-          "word": "is",
-          "start": 77.72,
-          "end": 77.88,
-          "confidence": 0.43
-        },
-        {
-          "word": "the",
+          "word": "The",
           "start": 77.88,
           "end": 78.12,
-          "confidence": 0.8
+          "confidence": 0.84
         },
         {
-          "word": "day,",
+          "word": "big",
           "start": 78.12,
-          "end": 78.4,
-          "confidence": 0.71
+          "end": 78.38,
+          "confidence": 0.7
         },
         {
-          "word": "this",
+          "word": "dogs",
           "start": 78.5,
           "end": 78.62,
-          "confidence": 0.99
+          "confidence": 0.98
         },
         {
-          "word": "is",
+          "word": "bark,",
           "start": 78.62,
           "end": 78.8,
           "confidence": 0.95
         },
         {
-          "word": "the",
+          "word": "but",
           "start": 78.8,
           "end": 79.04,
           "confidence": 0.98
         },
         {
-          "word": "hour",
+          "word": "then",
           "start": 79.04,
-          "end": 79.38,
-          "confidence": 0.97
+          "end": 79.32,
+          "confidence": 0.98
+        },
+        {
+          "word": "they",
+          "start": 79.54,
+          "end": 79.76,
+          "confidence": 0.96
+        },
+        {
+          "word": "hide",
+          "start": 79.76,
+          "end": 79.94,
+          "confidence": 1
         }
       ]
     },
     {
-      "text": "Throw the trash cans, make a big mess",
-      "start": 79.54,
+      "text": "Because they know we’re coming inside",
+      "start": 79.94,
       "end": 81.72,
       "words": [
         {
-          "word": "Throw",
-          "start": 79.54,
-          "end": 79.74,
-          "confidence": 0.98
-        },
-        {
-          "word": "the",
-          "start": 79.74,
-          "end": 79.94,
-          "confidence": 1
-        },
-        {
-          "word": "trash",
+          "word": "Because",
           "start": 79.94,
           "end": 80.14,
           "confidence": 1
         },
         {
-          "word": "cans,",
+          "word": "they",
           "start": 80.14,
-          "end": 80.38,
+          "end": 80.36,
           "confidence": 0.98
         },
         {
-          "word": "make",
-          "start": 80.38,
+          "word": "know",
+          "start": 80.36,
           "end": 80.62,
           "confidence": 0.99
         },
         {
-          "word": "a",
+          "word": "we’re",
           "start": 80.62,
-          "end": 81.16,
+          "end": 80.88,
           "confidence": 0.98
         },
         {
-          "word": "big",
-          "start": 81.26,
+          "word": "coming",
+          "start": 81.22,
           "end": 81.54,
-          "confidence": 0.96
+          "confidence": 0.97
         },
         {
-          "word": "mess",
+          "word": "inside",
           "start": 81.54,
           "end": 81.72,
           "confidence": 1
@@ -1371,110 +1248,117 @@
       ]
     },
     {
-      "text": "We bring the chaos, we bring the stress",
+      "text": "Forget the toys, we want the power",
       "start": 81.72,
-      "end": 83.52,
+      "end": 83.36,
       "words": [
         {
-          "word": "We",
+          "word": "Forget",
           "start": 81.72,
-          "end": 82.12,
-          "confidence": 0.91
+          "end": 82.1,
+          "confidence": 0.93
         },
         {
-          "word": "bring",
-          "start": 82.26,
+          "word": "the",
+          "start": 82.24,
           "end": 82.34,
           "confidence": 0.99
         },
         {
-          "word": "the",
+          "word": "toys,",
           "start": 82.34,
-          "end": 82.5,
+          "end": 82.48,
           "confidence": 0.94
         },
         {
-          "word": "chaos,",
-          "start": 82.5,
+          "word": "we",
+          "start": 82.48,
           "end": 82.62,
-          "confidence": 0.96
+          "confidence": 0.98
         },
         {
-          "word": "we",
+          "word": "want",
           "start": 82.62,
-          "end": 83,
+          "end": 82.9,
           "confidence": 0.99
         },
         {
-          "word": "bring",
-          "start": 83.04,
+          "word": "the",
+          "start": 83.02,
           "end": 83.24,
-          "confidence": 0.89
+          "confidence": 0.77
+        },
+        {
+          "word": "power",
+          "start": 83.24,
+          "end": 83.36,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "text": "This is the day, this is the hour",
+      "start": 83.36,
+      "end": 85.14,
+      "words": [
+        {
+          "word": "This",
+          "start": 83.36,
+          "end": 83.52,
+          "confidence": 0.99
+        },
+        {
+          "word": "is",
+          "start": 83.52,
+          "end": 83.82,
+          "confidence": 0.96
         },
         {
           "word": "the",
-          "start": 83.24,
-          "end": 83.38,
-          "confidence": 1
+          "start": 83.98,
+          "end": 84.14,
+          "confidence": 0.76
         },
         {
-          "word": "stress",
-          "start": 83.38,
-          "end": 83.52,
+          "word": "day,",
+          "start": 84.14,
+          "end": 84.26,
+          "confidence": 0.99
+        },
+        {
+          "word": "this",
+          "start": 84.26,
+          "end": 84.42,
+          "confidence": 0.98
+        },
+        {
+          "word": "is",
+          "start": 84.42,
+          "end": 84.78,
+          "confidence": 0.88
+        },
+        {
+          "word": "the",
+          "start": 84.78,
+          "end": 85,
+          "confidence": 0.35
+        },
+        {
+          "word": "hour",
+          "start": 85,
+          "end": 85.14,
           "confidence": 0.99
         }
       ]
     },
     {
-      "text": "From the roof to the ground, we run the block",
-      "start": 83.52,
-      "end": 85.9,
+      "text": "Throw the trash cans, make a big mess",
+      "start": 85.14,
+      "end": 86.92,
       "words": [
         {
-          "word": "From",
-          "start": 83.52,
-          "end": 83.86,
-          "confidence": 0.97
-        },
-        {
-          "word": "the",
-          "start": 84.04,
-          "end": 84.14,
-          "confidence": 0.96
-        },
-        {
-          "word": "roof",
-          "start": 84.14,
-          "end": 84.28,
-          "confidence": 0.99
-        },
-        {
-          "word": "to",
-          "start": 84.28,
-          "end": 84.42,
-          "confidence": 1
-        },
-        {
-          "word": "the",
-          "start": 84.42,
-          "end": 84.76,
-          "confidence": 0.83
-        },
-        {
-          "word": "ground,",
-          "start": 84.88,
-          "end": 85,
-          "confidence": 0.16
-        },
-        {
-          "word": "we",
-          "start": 85,
-          "end": 85.16,
-          "confidence": 0.98
-        },
-        {
-          "word": "run",
-          "start": 85.16,
+          "word": "Throw",
+          "start": 85.14,
           "end": 85.4,
           "confidence": 0.99
         },
@@ -1482,709 +1366,695 @@
           "word": "the",
           "start": 85.4,
           "end": 85.68,
-          "confidence": 0.84
+          "confidence": 0.93
         },
         {
-          "word": "block",
+          "word": "trash",
           "start": 85.68,
           "end": 85.9,
-          "confidence": 0.98
-        }
-      ]
-    },
-    {
-      "text": "We don’t stop until six o'clock.",
-      "start": 85.9,
-      "end": 87.06,
-      "words": [
+          "confidence": 0.52
+        },
         {
-          "word": "We",
+          "word": "cans,",
           "start": 85.9,
-          "end": 86.06,
+          "end": 86.04,
           "confidence": 0.99
         },
         {
-          "word": "don’t",
-          "start": 86.06,
+          "word": "make",
+          "start": 86.04,
           "end": 86.2,
           "confidence": 0.98
         },
         {
-          "word": "stop",
+          "word": "a",
           "start": 86.2,
-          "end": 86.5,
+          "end": 86.48,
           "confidence": 1
         },
         {
-          "word": "until",
-          "start": 86.62,
+          "word": "big",
+          "start": 86.5,
           "end": 86.76,
-          "confidence": 0.98
+          "confidence": 0.8
         },
         {
-          "word": "six",
+          "word": "mess",
           "start": 86.76,
           "end": 86.92,
-          "confidence": 0.99
-        },
-        {
-          "word": "o'clock.",
-          "start": 86.92,
-          "end": 87.06,
           "confidence": 0.99
         }
       ]
     },
     {
-      "text": "Soft fur, but the heart is cold",
-      "start": 87.06,
+      "text": "We bring the chaos, we bring the stress",
+      "start": 86.92,
       "end": 88.88,
       "words": [
         {
-          "word": "Soft",
-          "start": 87.06,
+          "word": "We",
+          "start": 86.92,
+          "end": 87.08,
+          "confidence": 0.99
+        },
+        {
+          "word": "bring",
+          "start": 87.08,
           "end": 87.44,
-          "confidence": 1
-        },
-        {
-          "word": "fur,",
-          "start": 87.6,
-          "end": 87.66,
-          "confidence": 0.96
-        },
-        {
-          "word": "but",
-          "start": 87.66,
-          "end": 87.82,
-          "confidence": 1
+          "confidence": 0.99
         },
         {
           "word": "the",
+          "start": 87.62,
+          "end": 87.68,
+          "confidence": 0.92
+        },
+        {
+          "word": "chaos,",
+          "start": 87.68,
+          "end": 87.82,
+          "confidence": 0.99
+        },
+        {
+          "word": "we",
           "start": 87.82,
           "end": 87.98,
           "confidence": 0.96
         },
         {
-          "word": "heart",
+          "word": "bring",
           "start": 87.98,
           "end": 88.28,
+          "confidence": 0.99
+        },
+        {
+          "word": "the",
+          "start": 88.28,
+          "end": 88.62,
+          "confidence": 0.97
+        },
+        {
+          "word": "stress",
+          "start": 88.62,
+          "end": 88.88,
+          "confidence": 0.97
+        }
+      ]
+    },
+    {
+      "text": "From the roof to the ground, we run the block",
+      "start": 88.88,
+      "end": 93.24,
+      "words": [
+        {
+          "word": "From",
+          "start": 88.88,
+          "end": 89.14,
+          "confidence": 0.98
+        },
+        {
+          "word": "the",
+          "start": 89.14,
+          "end": 89.5,
+          "confidence": 0.96
+        },
+        {
+          "word": "roof",
+          "start": 89.5,
+          "end": 89.74,
+          "confidence": 0.97
+        },
+        {
+          "word": "to",
+          "start": 89.74,
+          "end": 90.04,
+          "confidence": 0.99
+        },
+        {
+          "word": "the",
+          "start": 90.54,
+          "end": 90.84,
+          "confidence": 0.81
+        },
+        {
+          "word": "ground,",
+          "start": 90.84,
+          "end": 91,
+          "confidence": 0.97
+        },
+        {
+          "word": "we",
+          "start": 91,
+          "end": 91.28,
+          "confidence": 0.99
+        },
+        {
+          "word": "run",
+          "start": 91.28,
+          "end": 91.62,
+          "confidence": 0.88
+        },
+        {
+          "word": "the",
+          "start": 92.72,
+          "end": 92.86,
+          "confidence": 0.97
+        },
+        {
+          "word": "block",
+          "start": 92.86,
+          "end": 93.24,
+          "confidence": 0.99
+        }
+      ]
+    },
+    {
+      "text": "We don’t stop until six o'clock.",
+      "start": 93.24,
+      "end": 97.52,
+      "words": [
+        {
+          "word": "We",
+          "start": 93.24,
+          "end": 93.54,
+          "confidence": 0.99
+        },
+        {
+          "word": "don’t",
+          "start": 93.54,
+          "end": 94.04,
+          "confidence": 1
+        },
+        {
+          "word": "stop",
+          "start": 94.04,
+          "end": 94.5,
+          "confidence": 0.89
+        },
+        {
+          "word": "until",
+          "start": 94.5,
+          "end": 95.08,
+          "confidence": 0.98
+        },
+        {
+          "word": "six",
+          "start": 95.56,
+          "end": 96.34,
+          "confidence": 0.81
+        },
+        {
+          "word": "o'clock.",
+          "start": 97.12,
+          "end": 97.52,
+          "confidence": 0.94
+        }
+      ]
+    },
+    {
+      "text": "Soft fur, but the heart is cold",
+      "start": 97.52,
+      "end": 100.7,
+      "words": [
+        {
+          "word": "Soft",
+          "start": 97.52,
+          "end": 97.8,
+          "confidence": 1
+        },
+        {
+          "word": "fur,",
+          "start": 97.8,
+          "end": 98.38,
+          "confidence": 0.65
+        },
+        {
+          "word": "but",
+          "start": 98.38,
+          "end": 98.82,
+          "confidence": 0.4
+        },
+        {
+          "word": "the",
+          "start": 98.82,
+          "end": 99.16,
+          "confidence": 0.68
+        },
+        {
+          "word": "heart",
+          "start": 99.16,
+          "end": 99.38,
           "confidence": 1
         },
         {
           "word": "is",
-          "start": 88.4,
-          "end": 88.64,
-          "confidence": 0.97
+          "start": 99.38,
+          "end": 100.02,
+          "confidence": 0.77
         },
         {
           "word": "cold",
-          "start": 88.64,
-          "end": 88.88,
-          "confidence": 0.99
+          "start": 100.02,
+          "end": 100.7,
+          "confidence": 0.87
         }
       ]
     },
     {
       "text": "We do exactly what we are told... by no one.",
-      "start": 88.88,
-      "end": 93.22,
+      "start": 100.7,
+      "end": 105.72,
       "words": [
         {
           "word": "We",
-          "start": 88.88,
-          "end": 89.16,
+          "start": 100.7,
+          "end": 101.02,
           "confidence": 0.99
         },
         {
           "word": "do",
-          "start": 89.16,
-          "end": 89.5,
-          "confidence": 0.98
+          "start": 101.02,
+          "end": 101.24,
+          "confidence": 0.96
         },
         {
           "word": "exactly",
-          "start": 89.5,
-          "end": 89.72,
-          "confidence": 1
+          "start": 101.24,
+          "end": 101.66,
+          "confidence": 0.99
         },
         {
           "word": "what",
-          "start": 89.72,
-          "end": 90.16,
-          "confidence": 1
+          "start": 101.66,
+          "end": 102.28,
+          "confidence": 0.96
         },
         {
           "word": "we",
-          "start": 90.46,
-          "end": 90.68,
-          "confidence": 0.98
+          "start": 102.28,
+          "end": 102.62,
+          "confidence": 0.94
         },
         {
           "word": "are",
-          "start": 90.68,
-          "end": 90.96,
-          "confidence": 0.49
+          "start": 102.62,
+          "end": 102.82,
+          "confidence": 0.96
         },
         {
           "word": "told...",
-          "start": 90.96,
-          "end": 91.3,
-          "confidence": 0.9
+          "start": 104.04,
+          "end": 104.38,
+          "confidence": 0.93
         },
         {
           "word": "by",
-          "start": 91.3,
-          "end": 91.64,
-          "confidence": 0.83
+          "start": 104.38,
+          "end": 104.8,
+          "confidence": 0.93
         },
         {
           "word": "no",
-          "start": 91.9,
-          "end": 92.88,
-          "confidence": 0.99
+          "start": 104.8,
+          "end": 105.26,
+          "confidence": 0.79
         },
         {
           "word": "one.",
-          "start": 92.88,
-          "end": 93.22,
+          "start": 105.26,
+          "end": 105.72,
           "confidence": 0.99
         }
       ]
+    },
+    {
+      "text": "",
+      "start": 105.72,
+      "end": 107.62,
+      "words": []
     },
     {
       "text": "No one owns us.",
-      "start": 93.22,
-      "end": 95.2,
+      "start": 107.62,
+      "end": 109.24,
       "words": [
         {
           "word": "No",
-          "start": 93.22,
-          "end": 93.54,
-          "confidence": 1
+          "start": 107.62,
+          "end": 107.9,
+          "confidence": 0.88
         },
         {
           "word": "one",
-          "start": 93.54,
-          "end": 94.04,
-          "confidence": 0.99
+          "start": 107.9,
+          "end": 108.34,
+          "confidence": 0.98
         },
         {
           "word": "owns",
-          "start": 94.04,
-          "end": 94.52,
-          "confidence": 0.84
+          "start": 108.34,
+          "end": 108.78,
+          "confidence": 0.98
         },
         {
           "word": "us.",
-          "start": 94.52,
-          "end": 95.2,
-          "confidence": 0.98
+          "start": 108.78,
+          "end": 109.24,
+          "confidence": 0.47
         }
       ]
     },
     {
+      "text": "",
+      "start": 109.24,
+      "end": 109.3,
+      "words": []
+    },
+    {
       "text": "No one stops us.",
-      "start": 95.52,
-      "end": 98.24,
+      "start": 109.3,
+      "end": 111.14,
       "words": [
         {
           "word": "No",
-          "start": 95.52,
-          "end": 96.54,
-          "confidence": 0.86
+          "start": 109.3,
+          "end": 109.68,
+          "confidence": 0.43
         },
         {
           "word": "one",
-          "start": 97.34,
-          "end": 97.52,
-          "confidence": 0.99
+          "start": 109.68,
+          "end": 109.9,
+          "confidence": 0.81
         },
         {
           "word": "stops",
-          "start": 97.52,
-          "end": 97.8,
-          "confidence": 0.99
+          "start": 109.9,
+          "end": 110.4,
+          "confidence": 0.55
         },
         {
           "word": "us.",
-          "start": 97.8,
-          "end": 98.24,
-          "confidence": 0.52
+          "start": 110.4,
+          "end": 110.72,
+          "confidence": 0.95
         }
       ]
     },
     {
       "text": "The city is ours, the cats are free",
-      "start": 98.24,
-      "end": 101.24,
+      "start": 111.14,
+      "end": 114.26,
       "words": [
         {
           "word": "The",
-          "start": 98.24,
-          "end": 98.5,
-          "confidence": 0.99
+          "start": 111.14,
+          "end": 111.16,
+          "confidence": 0.96
         },
         {
           "word": "city",
-          "start": 98.5,
-          "end": 98.84,
+          "start": 111.16,
+          "end": 111.6,
           "confidence": 0.99
         },
         {
           "word": "is",
-          "start": 99.02,
-          "end": 99.18,
-          "confidence": 1
-        },
-        {
-          "word": "ours,",
-          "start": 99.18,
-          "end": 99.38,
-          "confidence": 1
-        },
-        {
-          "word": "the",
-          "start": 99.38,
-          "end": 100.02,
-          "confidence": 0.99
-        },
-        {
-          "word": "cats",
-          "start": 100.02,
-          "end": 100.7,
+          "start": 111.6,
+          "end": 111.82,
           "confidence": 0.98
         },
         {
-          "word": "are",
-          "start": 100.7,
-          "end": 101,
+          "word": "ours,",
+          "start": 111.82,
+          "end": 112.18,
           "confidence": 0.99
         },
         {
+          "word": "the",
+          "start": 113.3,
+          "end": 113.42,
+          "confidence": 0.47
+        },
+        {
+          "word": "cats",
+          "start": 113.42,
+          "end": 113.62,
+          "confidence": 0.59
+        },
+        {
+          "word": "are",
+          "start": 113.62,
+          "end": 113.86,
+          "confidence": 0.95
+        },
+        {
           "word": "free",
-          "start": 101,
-          "end": 101.24,
-          "confidence": 0.93
+          "start": 113.86,
+          "end": 114.26,
+          "confidence": 0.98
         }
       ]
     },
     {
       "text": "We cause the trouble that you can’t see",
-      "start": 101.24,
-      "end": 106.2,
+      "start": 114.26,
+      "end": 118.16,
       "words": [
         {
           "word": "We",
-          "start": 101.24,
-          "end": 101.8,
-          "confidence": 0.99
+          "start": 114.26,
+          "end": 114.6,
+          "confidence": 0.97
         },
         {
           "word": "cause",
-          "start": 102.08,
-          "end": 102.28,
-          "confidence": 0.91
-        },
-        {
-          "word": "the",
-          "start": 102.28,
-          "end": 102.64,
-          "confidence": 0.99
-        },
-        {
-          "word": "trouble",
-          "start": 102.64,
-          "end": 103.14,
-          "confidence": 0.97
-        },
-        {
-          "word": "that",
-          "start": 103.96,
-          "end": 104.36,
-          "confidence": 0.98
-        },
-        {
-          "word": "you",
-          "start": 104.36,
-          "end": 104.82,
-          "confidence": 0.99
-        },
-        {
-          "word": "can’t",
-          "start": 104.82,
-          "end": 105.54,
-          "confidence": 0.97
-        },
-        {
-          "word": "see",
-          "start": 105.54,
-          "end": 106.2,
-          "confidence": 1
-        }
-      ]
-    },
-    {
-      "text": "No rules tonight, just noise and fire",
-      "start": 107.5,
-      "end": 110.38,
-      "words": [
-        {
-          "word": "No",
-          "start": 107.5,
-          "end": 107.88,
-          "confidence": 0.97
-        },
-        {
-          "word": "rules",
-          "start": 107.88,
-          "end": 108.34,
-          "confidence": 0.99
-        },
-        {
-          "word": "tonight,",
-          "start": 108.34,
-          "end": 108.9,
-          "confidence": 0.98
-        },
-        {
-          "word": "just",
-          "start": 108.9,
-          "end": 109.35,
-          "confidence": 0.91
-        },
-        {
-          "word": "noise",
-          "start": 109.35,
-          "end": 109.46,
-          "confidence": 0.76
-        },
-        {
-          "word": "and",
-          "start": 109.46,
-          "end": 109.9,
-          "confidence": 0.87
-        },
-        {
-          "word": "fire",
-          "start": 109.9,
-          "end": 110.38,
-          "confidence": 0.57
-        }
-      ]
-    },
-    {
-      "text": "We’re taking the streets, we’re going higher",
-      "start": 110.38,
-      "end": 113.64,
-      "words": [
-        {
-          "word": "We’re",
-          "start": 110.38,
-          "end": 110.76,
-          "confidence": 0.89
-        },
-        {
-          "word": "taking",
-          "start": 111.06,
-          "end": 111.16,
-          "confidence": 0.97
-        },
-        {
-          "word": "the",
-          "start": 111.16,
-          "end": 111.52,
-          "confidence": 0.99
-        },
-        {
-          "word": "streets,",
-          "start": 111.52,
-          "end": 111.82,
-          "confidence": 0.99
-        },
-        {
-          "word": "we’re",
-          "start": 111.82,
-          "end": 112.24,
-          "confidence": 1
-        },
-        {
-          "word": "going",
-          "start": 113.32,
-          "end": 113.42,
-          "confidence": 0.55
-        },
-        {
-          "word": "higher",
-          "start": 113.42,
-          "end": 113.64,
-          "confidence": 0.6
-        }
-      ]
-    },
-    {
-      "text": "The underground kings are finally found",
-      "start": 113.64,
-      "end": 115.96,
-      "words": [
-        {
-          "word": "The",
-          "start": 113.64,
-          "end": 113.86,
-          "confidence": 0.94
-        },
-        {
-          "word": "underground",
-          "start": 113.86,
-          "end": 114.26,
-          "confidence": 0.98
-        },
-        {
-          "word": "kings",
-          "start": 114.26,
-          "end": 114.62,
-          "confidence": 0.98
-        },
-        {
-          "word": "are",
-          "start": 114.62,
+          "start": 114.6,
           "end": 114.96,
           "confidence": 0.99
         },
         {
-          "word": "finally",
+          "word": "the",
           "start": 114.96,
-          "end": 115.3,
+          "end": 115.52,
+          "confidence": 0.84
+        },
+        {
+          "word": "trouble",
+          "start": 115.52,
+          "end": 115.96,
           "confidence": 0.99
         },
         {
-          "word": "found",
-          "start": 115.3,
-          "end": 115.96,
-          "confidence": 0.52
-        }
-      ]
-    },
-    {
-      "text": "Listen to the paws hitting the ground.",
-      "start": 116.36,
-      "end": 119.62,
-      "words": [
-        {
-          "word": "Listen",
-          "start": 116.36,
+          "word": "that",
+          "start": 116.38,
           "end": 116.56,
-          "confidence": 0.94
+          "confidence": 0.9
         },
         {
-          "word": "to",
+          "word": "you",
           "start": 116.56,
           "end": 116.9,
           "confidence": 0.99
         },
         {
-          "word": "the",
+          "word": "can’t",
           "start": 116.9,
           "end": 117.56,
           "confidence": 0.98
         },
         {
-          "word": "paws",
-          "start": 117.94,
+          "word": "see",
+          "start": 117.96,
           "end": 118.16,
           "confidence": 0.97
-        },
-        {
-          "word": "hitting",
-          "start": 118.16,
-          "end": 118.7,
-          "confidence": 0.94
-        },
-        {
-          "word": "the",
-          "start": 118.7,
-          "end": 118.98,
-          "confidence": 0.98
-        },
-        {
-          "word": "ground.",
-          "start": 118.98,
-          "end": 119.62,
-          "confidence": 1
         }
       ]
     },
     {
-      "text": "The sun is rising...",
-      "start": 119.94,
-      "end": 121.58,
+      "text": "No rules tonight, just noise and fire",
+      "start": 118.16,
+      "end": 121.44,
       "words": [
         {
-          "word": "The",
-          "start": 119.94,
-          "end": 120.16,
-          "confidence": 0.96
+          "word": "No",
+          "start": 118.16,
+          "end": 118.68,
+          "confidence": 0.95
         },
         {
-          "word": "sun",
+          "word": "rules",
+          "start": 118.68,
+          "end": 118.98,
+          "confidence": 0.97
+        },
+        {
+          "word": "tonight,",
+          "start": 118.98,
+          "end": 119.32,
+          "confidence": 0.99
+        },
+        {
+          "word": "just",
+          "start": 119.9,
+          "end": 120.16,
+          "confidence": 0.95
+        },
+        {
+          "word": "noise",
           "start": 120.16,
           "end": 120.5,
-          "confidence": 0.86
+          "confidence": 0.83
         },
         {
-          "word": "is",
+          "word": "and",
           "start": 120.5,
           "end": 120.74,
           "confidence": 0.99
         },
         {
-          "word": "rising...",
+          "word": "fire",
           "start": 120.74,
-          "end": 121.18,
+          "end": 121.14,
           "confidence": 0.98
         }
       ]
     },
     {
-      "text": "The morning is near.",
-      "start": 121.58,
-      "end": 123.68,
+      "text": "We’re taking the streets, we’re going higher",
+      "start": 121.44,
+      "end": 127.0,
       "words": [
         {
-          "word": "The",
-          "start": 121.58,
+          "word": "We’re",
+          "start": 121.44,
           "end": 121.82,
-          "confidence": 0.95
+          "confidence": 0.91
         },
         {
-          "word": "morning",
+          "word": "taking",
           "start": 121.82,
-          "end": 122.5,
-          "confidence": 0.94
-        },
-        {
-          "word": "is",
-          "start": 122.5,
-          "end": 123.2,
-          "confidence": 0.98
-        },
-        {
-          "word": "near.",
-          "start": 123.52,
-          "end": 123.68,
-          "confidence": 0.98
-        }
-      ]
-    },
-    {
-      "text": "But look at the mess, and feel the fear.",
-      "start": 123.68,
-      "end": 134.02,
-      "words": [
-        {
-          "word": "But",
-          "start": 123.68,
-          "end": 124.38,
-          "confidence": 0.85
-        },
-        {
-          "word": "look",
-          "start": 124.38,
-          "end": 125.48,
-          "confidence": 0.7
-        },
-        {
-          "word": "at",
-          "start": 126.92,
-          "end": 127,
-          "confidence": 0.94
+          "end": 122.48,
+          "confidence": 0.92
         },
         {
           "word": "the",
-          "start": 127,
-          "end": 127.88,
-          "confidence": 0.93
-        },
-        {
-          "word": "mess,",
-          "start": 127.88,
-          "end": 128.5,
-          "confidence": 0.99
-        },
-        {
-          "word": "and",
-          "start": 130.76,
-          "end": 131.16,
+          "start": 122.48,
+          "end": 123.06,
           "confidence": 0.97
         },
         {
-          "word": "feel",
-          "start": 131.16,
-          "end": 131.46,
-          "confidence": 0.99
+          "word": "streets,",
+          "start": 123.5,
+          "end": 123.68,
+          "confidence": 0.97
         },
         {
-          "word": "the",
+          "word": "we’re",
+          "start": 123.68,
+          "end": 124.38,
+          "confidence": 0.9
+        },
+        {
+          "word": "going",
+          "start": 124.38,
+          "end": 125.48,
+          "confidence": 0.59
+        },
+        {
+          "word": "higher",
+          "start": 126.92,
+          "end": 127,
+          "confidence": 0.95
+        }
+      ]
+    },
+    {
+      "text": "The underground kings are finally found",
+      "start": 127.0,
+      "end": 134.12,
+      "words": [
+        {
+          "word": "The",
+          "start": 127,
+          "end": 127.86,
+          "confidence": 0.9
+        },
+        {
+          "word": "underground",
+          "start": 127.86,
+          "end": 128.46,
+          "confidence": 1
+        },
+        {
+          "word": "kings",
+          "start": 130.7,
+          "end": 131.16,
+          "confidence": 0.96
+        },
+        {
+          "word": "are",
+          "start": 131.16,
+          "end": 131.46,
+          "confidence": 0.98
+        },
+        {
+          "word": "finally",
           "start": 131.46,
           "end": 131.7,
           "confidence": 0.99
         },
         {
-          "word": "fear.",
+          "word": "found",
           "start": 131.7,
-          "end": 132.98,
-          "confidence": 0.11
+          "end": 133.02,
+          "confidence": 0.2
         }
       ]
     },
     {
-      "text": "We’re going back to our homes for now...",
-      "start": 134.02,
-      "end": 140.02,
+      "text": "Listen to the paws hitting the ground.",
+      "start": 134.12,
+      "end": 140.04,
       "words": [
         {
-          "word": "We’re",
-          "start": 134.02,
-          "end": 134.54,
-          "confidence": 0.43
-        },
-        {
-          "word": "going",
-          "start": 134.54,
-          "end": 134.82,
-          "confidence": 0.85
-        },
-        {
-          "word": "back",
-          "start": 134.82,
-          "end": 135.14,
-          "confidence": 1
+          "word": "Listen",
+          "start": 134.12,
+          "end": 134.7,
+          "confidence": 0.46
         },
         {
           "word": "to",
+          "start": 134.7,
+          "end": 135.14,
+          "confidence": 0.97
+        },
+        {
+          "word": "the",
           "start": 135.14,
           "end": 135.62,
-          "confidence": 1
+          "confidence": 0.99
         },
         {
-          "word": "our",
-          "start": 138.24,
+          "word": "paws",
+          "start": 138.18,
           "end": 138.38,
-          "confidence": 0.82
+          "confidence": 0.81
         },
         {
-          "word": "homes",
+          "word": "hitting",
           "start": 138.38,
           "end": 138.64,
           "confidence": 0.94
         },
         {
-          "word": "for",
+          "word": "the",
           "start": 138.64,
           "end": 138.86,
           "confidence": 1
         },
         {
-          "word": "now...",
+          "word": "ground.",
           "start": 138.86,
           "end": 139.4,
           "confidence": 0.98
@@ -2192,60 +2062,250 @@
       ]
     },
     {
-      "text": "But tonight?",
-      "start": 140.02,
-      "end": 140.58,
+      "text": "The sun is rising...",
+      "start": 140.04,
+      "end": 141.12,
       "words": [
         {
-          "word": "But",
-          "start": 140.02,
+          "word": "The",
+          "start": 140.04,
           "end": 140.18,
           "confidence": 0.98
         },
         {
-          "word": "tonight?",
+          "word": "sun",
           "start": 140.18,
           "end": 140.58,
+          "confidence": 0.97
+        },
+        {
+          "word": "is",
+          "start": 140.58,
+          "end": 140.86,
+          "confidence": 0.99
+        },
+        {
+          "word": "rising...",
+          "start": 140.86,
+          "end": 141.12,
+          "confidence": 0.99
+        }
+      ]
+    },
+    {
+      "text": "",
+      "start": 141.12,
+      "end": 141.86,
+      "words": []
+    },
+    {
+      "text": "The morning is near.",
+      "start": 141.86,
+      "end": 142.58,
+      "words": [
+        {
+          "word": "The",
+          "start": 141.86,
+          "end": 141.96,
+          "confidence": 0.86
+        },
+        {
+          "word": "morning",
+          "start": 141.96,
+          "end": 142.18,
+          "confidence": 0.98
+        },
+        {
+          "word": "is",
+          "start": 142.18,
+          "end": 142.4,
+          "confidence": 0.98
+        },
+        {
+          "word": "near.",
+          "start": 142.4,
+          "end": 142.58,
+          "confidence": 0.99
+        }
+      ]
+    },
+    {
+      "text": "But look at the mess, and feel the fear.",
+      "start": 142.58,
+      "end": 146.62,
+      "words": [
+        {
+          "word": "But",
+          "start": 142.58,
+          "end": 143.18,
+          "confidence": 1
+        },
+        {
+          "word": "look",
+          "start": 143.18,
+          "end": 143.68,
+          "confidence": 0.62
+        },
+        {
+          "word": "at",
+          "start": 143.68,
+          "end": 143.94,
+          "confidence": 0.66
+        },
+        {
+          "word": "the",
+          "start": 143.94,
+          "end": 144.16,
+          "confidence": 0.99
+        },
+        {
+          "word": "mess,",
+          "start": 144.16,
+          "end": 144.54,
+          "confidence": 1
+        },
+        {
+          "word": "and",
+          "start": 145.36,
+          "end": 145.52,
+          "confidence": 0.96
+        },
+        {
+          "word": "feel",
+          "start": 145.52,
+          "end": 145.84,
+          "confidence": 0.93
+        },
+        {
+          "word": "the",
+          "start": 145.84,
+          "end": 146.22,
+          "confidence": 1
+        },
+        {
+          "word": "fear.",
+          "start": 146.22,
+          "end": 146.62,
+          "confidence": 0.99
+        }
+      ]
+    },
+    {
+      "text": "We’re going back to our homes for now...",
+      "start": 146.62,
+      "end": 151.94,
+      "words": [
+        {
+          "word": "We’re",
+          "start": 146.62,
+          "end": 146.88,
+          "confidence": 1
+        },
+        {
+          "word": "going",
+          "start": 146.88,
+          "end": 147.24,
+          "confidence": 0.99
+        },
+        {
+          "word": "back",
+          "start": 147.24,
+          "end": 147.5,
+          "confidence": 0.93
+        },
+        {
+          "word": "to",
+          "start": 147.5,
+          "end": 147.84,
+          "confidence": 0.99
+        },
+        {
+          "word": "our",
+          "start": 148.94,
+          "end": 149.04,
+          "confidence": 0.93
+        },
+        {
+          "word": "homes",
+          "start": 149.04,
+          "end": 149.56,
+          "confidence": 0.99
+        },
+        {
+          "word": "for",
+          "start": 150.08,
+          "end": 151.48,
+          "confidence": 0.9
+        },
+        {
+          "word": "now...",
+          "start": 151.48,
+          "end": 151.94,
+          "confidence": 0.88
+        }
+      ]
+    },
+    {
+      "text": "But tonight?",
+      "start": 151.94,
+      "end": 152.6,
+      "words": [
+        {
+          "word": "But",
+          "start": 151.94,
+          "end": 152.32,
+          "confidence": 0.89
+        },
+        {
+          "word": "tonight?",
+          "start": 152.32,
+          "end": 152.6,
           "confidence": 0.98
         }
       ]
     },
     {
       "text": "Tonight we own the town.",
-      "start": 140.58,
-      "end": 176.18,
+      "start": 152.6,
+      "end": 154.925,
       "words": [
         {
           "word": "Tonight",
-          "start": 140.58,
-          "end": 140.86,
-          "confidence": 1
+          "start": 152.6,
+          "end": 153,
+          "confidence": 0.92
         },
         {
           "word": "we",
-          "start": 140.86,
-          "end": 141.16,
-          "confidence": 0.99
+          "start": 153,
+          "end": 153.481,
+          "confidence": 0
         },
         {
           "word": "own",
-          "start": 141.84,
-          "end": 141.96,
-          "confidence": 0.82
+          "start": 153.481,
+          "end": 153.963,
+          "confidence": 0
         },
         {
           "word": "the",
-          "start": 141.96,
-          "end": 142.18,
-          "confidence": 0.98
+          "start": 153.963,
+          "end": 154.444,
+          "confidence": 0
         },
         {
           "word": "town.",
-          "start": 142.18,
-          "end": 142.4,
-          "confidence": 0.99
+          "start": 154.444,
+          "end": 154.925,
+          "confidence": 0
         }
       ]
+    },
+    {
+      "text": "",
+      "start": 154.925,
+      "end": 176.18,
+      "words": []
     }
   ]
 }
